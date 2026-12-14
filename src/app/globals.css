@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+/* Tokens from docs/03-visual-design.md. */
+@theme {
+  --color-bg: #091820;
+  --color-panel: #14323b;
+  --color-panel-2: #1b414c;
+  --color-line: #265663;
+  --color-ink: #f1f8f7;
+  --color-mute: #a3c6c6;
+  --color-gold: #ffc93c;
+  --color-coral: #ff5d4a;
+  --color-cyan: #3ee0c8;
+  --color-violet: #a78bff;
+  --color-bad: #ff7b8a;
+
+  --radius-card: 22px;
+  --radius-btn: 14px;
+  --shadow-btn: 0 4px 0 rgba(0, 0, 0, 0.35);
+  --shadow-btn-down: 0 1px 0 rgba(0, 0, 0, 0.35);
+
+  --font-display: var(--font-lilita), "Arial Rounded MT Bold", system-ui, sans-serif;
+  --font-body: var(--font-nunito), system-ui, sans-serif;
+
+  --ease-arrive: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 1.45;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  min-height: 100dvh;
+  background:
+    radial-gradient(120% 60% at 50% -10%, #154152 0%, transparent 60%),
+    radial-gradient(80% 50% at 100% 100%, rgba(255, 93, 74, 0.08) 0%, transparent 60%),
+    var(--color-bg);
+  background-attachment: fixed;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: rgba(62, 224, 200, 0.35);
+}
+
+/* Avatar idle loop: 3 s breathing, 1 px head bob. */
+.av-idle .av-breathe {
+  transform-box: view-box;
+  transform-origin: 100px 262px;
+  animation: av-breathe 3s ease-in-out infinite;
+}
+.av-idle .av-bob {
+  animation: av-bob 3s ease-in-out infinite;
+}
+@keyframes av-breathe {
+  50% { transform: scaleY(1.01); }
+}
+@keyframes av-bob {
+  50% { transform: translateY(-1px); }
+}
+
+/* Slow light rays on the title screen. */
+.rays {
+  background: repeating-conic-gradient(from 0deg at 50% 0%, rgba(62, 224, 200, 0.07) 0deg 6deg, transparent 6deg 18deg);
+  animation: rays-turn 40s linear infinite;
+  transform-origin: 50% 0%;
+}
+@keyframes rays-turn {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pop-up {
+  0% { opacity: 0; transform: translateY(8px) scale(0.9); }
+  20% { opacity: 1; transform: translateY(0) scale(1.08); }
+  100% { opacity: 0; transform: translateY(-28px) scale(1); }
+}
+.pop-up { animation: pop-up 900ms var(--ease-arrive) forwards; }
+
+@keyframes shake {
+  20%, 60% { transform: translateX(-8px); }
+  40%, 80% { transform: translateX(8px); }
+}
+.shake { animation: shake 360ms ease-in-out; }
+
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+.rise-in { animation: rise-in 200ms var(--ease-arrive) both; }
+
+@keyframes drop-in {
+  from { opacity: 0; transform: translateY(-40px) scale(0.9); }
+  to { opacity: 1; transform: none; }
+}
+.drop-in { animation: drop-in 420ms var(--ease-arrive) both; }
+
+@keyframes shield-flip {
+  0% { transform: perspective(400px) rotateY(0); }
+  50% { transform: perspective(400px) rotateY(90deg) scale(1.1); }
+  100% { transform: perspective(400px) rotateY(0) scale(1); }
+}
+.shield-flip { animation: shield-flip 700ms var(--ease-arrive) both; }
+
+@keyframes burst {
+  from { opacity: 0.9; transform: scale(0.4); }
+  to { opacity: 0; transform: scale(1.8); }
+}
+.burst { animation: burst 700ms ease-out both; }
+
+@keyframes confetti-fall {
+  from { transform: translateY(-20vh) rotate(0); opacity: 1; }
+  to { transform: translateY(110vh) rotate(720deg); opacity: 0.8; }
+}
+.confetti { animation: confetti-fall linear forwards; }
+
+@keyframes flame {
+  50% { transform: scale(1.12) rotate(-4deg); }
+}
+.flame { animation: flame 600ms ease-in-out infinite; display: inline-block; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .av-idle .av-breathe, .av-idle .av-bob, .rays, .flame { animation: none !important; }
+  .confetti, .burst { display: none !important; }
+}
+
+@media print {
+  html, body { background: #fff !important; color: #000 !important; }
+  .no-print { display: none !important; }
+}
