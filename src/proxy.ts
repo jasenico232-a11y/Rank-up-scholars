@@ -43,9 +43,11 @@ export async function proxy(request: NextRequest) {
 
   if (path.startsWith("/teacher")) {
     const isPublic = TEACHER_PUBLIC.some((p) => path.startsWith(p));
-    if (anonymous) return redirect("/play");
+    // A student device may open the sign-in pages, so a teacher can take
+    // over a shared lab computer. Everything else in /teacher is for teachers.
+    if (anonymous && !isPublic) return redirect("/play");
     if (!signedIn && !isPublic) return redirect("/teacher/sign-in");
-    if (signedIn && isPublic) return redirect("/teacher");
+    if (signedIn && !anonymous && isPublic) return redirect("/teacher");
   } else if (STUDENT_PREFIXES.some((p) => path === p || path.startsWith(p + "/"))) {
     if (!signedIn) return redirect("/join");
     if (!anonymous) return redirect("/teacher");

@@ -6,6 +6,7 @@
 --     in one step, so a class can never exist without its teacher
 --   * class_roster(): the nickname list for the join screen
 --   * new_student_pins(): makes picture PINs on the server for login cards
+--   * class_students(): the teacher's roster, with card and lock status
 --   * app.valid_avatar(): only catalogue values in students.avatar
 --   * is_demo on schools, so filler data can be found and removed
 
@@ -174,6 +175,24 @@ begin
 end $$;
 
 -- ---------------------------------------------------------------------------
+-- Teacher roster: who has a login card and who is locked out, without ever
+-- returning the PIN hash itself.
+-- ---------------------------------------------------------------------------
+
+create or replace function public.class_students(p_class uuid)
+returns table (id uuid, nickname text, consent_status text, has_card boolean, locked boolean,
+               archived boolean, rp integer, week_rp integer, matches integer, last_played date)
+language sql stable security definer set search_path = '' as $$
+  select st.id, st.nickname, st.consent_status, st.pin_hash <> '',
+         coalesce(st.locked_until > now(), false), st.archived_at is not null,
+         coalesce(ss.rp, 0), coalesce(ss.week_rp, 0), coalesce(ss.matches, 0), ss.last_played
+  from public.students st
+  left join public.student_stats ss on ss.student_id = st.id
+  where st.class_id = p_class and app.teaches_class(p_class)
+  order by st.archived_at is not null, lower(st.nickname)
+$$;
+
+-- ---------------------------------------------------------------------------
 -- Grants. Supabase grants execute to anon by default; none of these are for
 -- signed-out callers.
 -- ---------------------------------------------------------------------------
@@ -182,11 +201,13 @@ revoke all on function public.school_choices() from public, anon;
 revoke all on function public.create_class(text, smallint) from public, anon;
 revoke all on function public.class_roster(text) from public, anon;
 revoke all on function public.new_student_pins(uuid, uuid[]) from public, anon;
+revoke all on function public.class_students(uuid) from public, anon;
 revoke all on function public.update_my_profile(jsonb, text, text) from public, anon;
 grant execute on function public.school_choices() to authenticated;
 grant execute on function public.create_class(text, smallint) to authenticated;
 grant execute on function public.class_roster(text) to authenticated;
 grant execute on function public.new_student_pins(uuid, uuid[]) to authenticated;
+grant execute on function public.class_students(uuid) to authenticated;
 grant execute on function public.update_my_profile(jsonb, text, text) to authenticated;
 revoke all on function app.new_join_code() from public, authenticated;
 grant execute on function app.valid_avatar(jsonb) to authenticated;

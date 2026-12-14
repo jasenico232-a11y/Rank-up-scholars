@@ -17,6 +17,8 @@ insert into students(class_id,nickname) select id, 'Dre' from classes where name
 insert into students(class_id,nickname) select id, 'Tia' from classes where name = '7B';
 do $$ begin insert into students(class_id,nickname,avatar) select id, 'Bad', '{"top":"x\"><script>"}' from classes where name = '7B'; raise notice 'BUG bad avatar stored'; exception when others then raise notice 'ok avatar refused'; end $$;
 select 'pins made:', count(*) filter (where pin ~ '^[0-8]-[0-8]-[0-8]$') from new_student_pins((select id from classes where name = '7B'));
+insert into students(class_id,nickname) select id, 'Kai' from classes where name = '7B';
+select 'cards Dre=t,Kai=f,Tia=t:', string_agg(nickname || '=' || has_card, ',' order by nickname) from class_students((select id from classes where name = '7B'));
 
 -- Another teacher cannot make PINs for that class.
 set request.jwt.sub='00000000-0000-0000-0000-0000000000a2';
@@ -25,12 +27,15 @@ select 'teacher cannot list roster:', count(*) from class_roster((select join_co
 
 -- A fresh device sees the nicknames for a real code and nothing for a wrong one.
 reset role;
-create temp table codes as select name, join_code from classes;
+create temp table codes as select id, name, join_code from classes;
 grant select on codes to authenticated;
 set role authenticated;
 set request.jwt.sub='00000000-0000-0000-0000-0000000000b3';
 select 'roster 7B:', string_agg(nickname, ',') from class_roster((select lower(join_code) from codes where name = '7B'));
 select 'roster wrong code:', count(*) from class_roster('ZZZZZZ');
+set request.jwt.sub='00000000-0000-0000-0000-0000000000a2';
+select 'other teacher sees 0 students:', count(*) from class_students((select id from codes where name = '7B'));
+set request.jwt.sub='00000000-0000-0000-0000-0000000000b3';
 
 -- A linked student cannot read the school list or save a junk look.
 set request.jwt.sub='00000000-0000-0000-0000-0000000000b1';

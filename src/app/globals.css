@@ -155,4 +155,9 @@ h1, h2, h3, .font-display {
 @media print {
   html, body { background: #fff !important; color: #000 !important; }
   .no-print { display: none !important; }
+  @page { size: A4; margin: 10mm; }
+  .card-sheet { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  .login-card { break-inside: avoid; height: 64mm; border: 1.5px dashed #555 !important; background: #fff !important; color: #000 !important; }
+  .login-card .muted { color: #333 !important; }
+  .print-page-break { break-after: page; }
 }
