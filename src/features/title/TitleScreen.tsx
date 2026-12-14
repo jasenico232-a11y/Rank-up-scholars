@@ -3,41 +3,28 @@
 /**
  * Title and loader: night sky with slow rays, the rank shield, the player's
  * head running along a race track to a flag, and rotating career tips.
- * While the bar runs it checks whether this device is already linked to a
- * player, so the button goes straight to the right place.
+ * The server has already worked out where this device should go (see
+ * app/page.tsx); the bar runs once for the feel of it, then the button shows.
  */
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Avatar } from "@/features/avatar/Avatar";
 import { LinkButton } from "@/components/ui/Button";
 import { RankShield } from "@/components/ui/RankShield";
-import { getBrowserClient } from "@/lib/supabase/browser";
 
 type Tip = { name: string; summary: string; colour: string };
-type Destination = "join" | "play" | "teacher" | null;
+export type Destination = "join" | "play" | "teacher";
 
 const RUNNER = { skin: "#7b4b2f", hair: "fade", top: "coral", head: "phones" };
 
-async function whereTo(): Promise<Destination> {
-  const sb = getBrowserClient();
-  if (!sb) return "join";
-  const { data } = await sb.auth.getSession();
-  const user = data.session?.user;
-  if (!user) return "join";
-  if (!user.is_anonymous) return "teacher";
-  const link = await sb.from("student_sessions").select("student_id").eq("auth_user_id", user.id).maybeSingle();
-  return link.data ? "play" : "join";
-}
-
-export function TitleScreen({ tips, connected }: { tips: Tip[]; connected: boolean }) {
+export function TitleScreen({ tips, connected, dest: target }: { tips: Tip[]; connected: boolean; dest: Destination }) {
   const [progress, setProgress] = useState(0);
-  const [dest, setDest] = useState<Destination>(null);
+  const [dest, setDest] = useState<Destination | null>(null);
   const [tip, setTip] = useState(0);
 
   useEffect(() => {
     let alive = true;
     const started = performance.now();
-    const check = connected ? whereTo().catch(() => "join" as const) : Promise.resolve("join" as const);
     let raf = 0;
     const tick = () => {
       const t = Math.min(1, (performance.now() - started) / 1100);
@@ -45,19 +32,17 @@ export function TitleScreen({ tips, connected }: { tips: Tip[]; connected: boole
       if (t < 1) raf = requestAnimationFrame(tick);
     };
     raf = requestAnimationFrame(tick);
-    void check.then((d) => {
-      const wait = Math.max(0, 1100 - (performance.now() - started));
-      setTimeout(() => {
-        if (!alive) return;
-        setProgress(100);
-        setDest(d);
-      }, wait);
-    });
+    const done = setTimeout(() => {
+      if (!alive) return;
+      setProgress(100);
+      setDest(target);
+    }, 1100);
     return () => {
       alive = false;
       cancelAnimationFrame(raf);
+      clearTimeout(done);
     };
-  }, [connected]);
+  }, [target]);
 
   useEffect(() => {
     const id = setInterval(() => setTip((n) => (n + 1) % tips.length), 3200);
