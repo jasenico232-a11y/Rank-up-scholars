@@ -1,0 +1,15 @@
+{
+  "_note": "Filler data to show how RankUp works. Change any number, then run pnpm seed:demo again. Remove it all with pnpm demo:remove. PINs here are for the demo class only.",
+  "school": "RankUp Demo School",
+  "class": { "name": "Demo 4C", "grade": 10, "join_code": "DEMO4C" },
+  "students": [
+    { "nickname": "KemFlash", "pin": "4-1-7", "rp": 642, "week_rp": 88, "xp": 2140, "coins": 410, "dream_job": "pilot", "avatar": { "skin": "#7b4b2f", "hair": "fade", "hairColour": "#1b120c", "top": "yaad", "head": "phones", "shoe": "glow" } },
+    { "nickname": "Shani", "pin": "2-5-8", "rp": 915, "week_rp": 121, "xp": 3320, "coins": 260, "dream_job": "nurse", "avatar": { "skin": "#5b3a26", "hair": "puffs", "hairColour": "#1b120c", "eyes": "almond", "top": "teal", "ear": "hoops" } },
+    { "nickname": "Dre Bolt", "pin": "0-3-6", "rp": 488, "week_rp": 64, "xp": 1500, "coins": 180, "dream_job": "athlete", "avatar": { "skin": "#4a2e1f", "hair": "buzz", "hairColour": "#1b120c", "top": "coral", "mouth": "grin" } },
+    { "nickname": "Tia Reads", "pin": "7-2-4", "rp": 1210, "week_rp": 97, "xp": 4410, "coins": 530, "dream_job": "lawyer", "avatar": { "skin": "#8f5a37", "hair": "braids", "hairColour": "#3a2416", "top": "white", "head": "specs", "face": "freckles" } },
+    { "nickname": "Javi", "pin": "1-6-3", "rp": 305, "week_rp": 40, "xp": 820, "coins": 150, "dream_job": "developer", "avatar": { "skin": "#a0663e", "hair": "twists", "hairColour": "#1b120c", "top": "night", "head": "visor" } },
+    { "nickname": "Ro Farmer", "pin": "5-0-2", "rp": 720, "week_rp": 75, "xp": 2600, "coins": 300, "dream_job": "farmer", "avatar": { "skin": "#6e4430", "hair": "locs", "hairColour": "#3a2416", "top": "gold", "shoe": "red" } },
+    { "nickname": "Mika", "pin": "8-4-1", "rp": 160, "week_rp": 30, "xp": 400, "coins": 190, "dream_job": "chef", "avatar": { "skin": "#c68a5c", "hair": "bun", "hairColour": "#6b3f22", "top": "coral", "mouth": "smirk" } },
+    { "nickname": "Leon", "pin": "3-7-0", "rp": 1530, "week_rp": 140, "xp": 6100, "coins": 640, "dream_job": "engineer", "avatar": { "skin": "#5b3a26", "hair": "afro", "hairColour": "#1b120c", "top": "night", "head": "crown", "extra": "medal", "shoe": "gold" } }
+  ]
+}
