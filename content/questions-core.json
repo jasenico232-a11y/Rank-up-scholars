@@ -1,0 +1,422 @@
+{
+ "reading": [
+  {
+   "question": "Which word rhymes with \"cat\"?",
+   "options": [
+    "hat",
+    "cup",
+    "dog",
+    "sun"
+   ],
+   "answer": 0,
+   "explain": "Hat and cat both end with the \"at\" sound.",
+   "career": "producer",
+   "topic": "Rhymes"
+  },
+  {
+   "question": "Shanice ___ to school every morning.",
+   "options": [
+    "walks",
+    "walk",
+    "walking",
+    "walker"
+   ],
+   "answer": 0,
+   "explain": "One person (Shanice) takes \"walks\" with an s.",
+   "career": "lawyer",
+   "topic": "Grammar"
+  },
+  {
+   "question": "What does \"enormous\" mean?",
+   "options": [
+    "very big",
+    "very small",
+    "very fast",
+    "very old"
+   ],
+   "answer": 0,
+   "explain": "Enormous means very, very big, like a cruise ship at the pier.",
+   "career": "lawyer",
+   "topic": "Vocabulary"
+  },
+  {
+   "question": "Which word is spelled correctly?",
+   "options": [
+    "because",
+    "becuz",
+    "becaus",
+    "bicause"
+   ],
+   "answer": 0,
+   "explain": "B, e, c, a, u, s, e spells because.",
+   "career": "developer",
+   "topic": "Spelling"
+  },
+  {
+   "question": "What is the opposite of \"happy\"?",
+   "options": [
+    "sad",
+    "glad",
+    "tall",
+    "kind"
+   ],
+   "answer": 0,
+   "explain": "Opposites have different meanings. Happy and sad are opposites.",
+   "career": "producer",
+   "topic": "Vocabulary"
+  },
+  {
+   "question": "\"The mango fell from the tree.\" What fell?",
+   "options": [
+    "the mango",
+    "the tree",
+    "the wind",
+    "the bird"
+   ],
+   "answer": 0,
+   "explain": "The sentence tells us the mango is what fell.",
+   "career": "farmer",
+   "topic": "Comprehension"
+  },
+  {
+   "question": "Which word is a noun (a person, place or thing)?",
+   "options": [
+    "beach",
+    "run",
+    "quickly",
+    "blue"
+   ],
+   "answer": 0,
+   "explain": "A beach is a place, so it is a noun.",
+   "career": "developer",
+   "topic": "Grammar"
+  },
+  {
+   "question": "Fill the gap to make a thing you read: b _ o k",
+   "options": [
+    "o",
+    "a",
+    "i",
+    "u"
+   ],
+   "answer": 0,
+   "explain": "B, o, o, k makes book.",
+   "career": "lawyer",
+   "topic": "Spelling"
+  },
+  {
+   "question": "Which sentence is written correctly?",
+   "options": [
+    "Where is my bag?",
+    "where is my bag?",
+    "Where is my bag.",
+    "where is my Bag"
+   ],
+   "answer": 0,
+   "explain": "A question starts with a capital letter and ends with a question mark.",
+   "career": "lawyer",
+   "topic": "Punctuation"
+  },
+  {
+   "question": "\"Tajay could barely keep his eyes open.\" How did Tajay feel?",
+   "options": [
+    "sleepy",
+    "angry",
+    "hungry",
+    "excited"
+   ],
+   "answer": 0,
+   "explain": "When your eyes keep closing, you feel sleepy.",
+   "career": "doctor",
+   "topic": "Comprehension"
+  },
+  {
+   "question": "What is the plural of \"child\"?",
+   "options": [
+    "children",
+    "childs",
+    "childes",
+    "childrens"
+   ],
+   "answer": 0,
+   "explain": "Child is a special word. More than one child is children.",
+   "career": "lawyer",
+   "topic": "Grammar"
+  },
+  {
+   "question": "Which word means the same as \"begin\"?",
+   "options": [
+    "start",
+    "stop",
+    "finish",
+    "end"
+   ],
+   "answer": 0,
+   "explain": "Begin and start mean the same thing.",
+   "career": "developer",
+   "topic": "Vocabulary"
+  },
+  {
+   "question": "\"Grandma made ackee and saltfish with fried dumplings at sunrise.\" Which meal is this?",
+   "options": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "a snack at night"
+   ],
+   "answer": 0,
+   "explain": "Sunrise is early morning, so it is breakfast.",
+   "career": "chef",
+   "topic": "Comprehension"
+  },
+  {
+   "question": "Which word starts with the \"sh\" sound?",
+   "options": [
+    "ship",
+    "chip",
+    "sip",
+    "tip"
+   ],
+   "answer": 0,
+   "explain": "S and h together make the \"sh\" sound in ship.",
+   "career": "producer",
+   "topic": "Phonics"
+  },
+  {
+   "question": "Which is a compound word (two words joined)?",
+   "options": [
+    "football",
+    "running",
+    "happy",
+    "table"
+   ],
+   "answer": 0,
+   "explain": "Foot plus ball makes football.",
+   "career": "athlete",
+   "topic": "Vocabulary"
+  },
+  {
+   "question": "\"Aaliyah's kite flew higher than the clouds.\" Which word tells how the kite flew?",
+   "options": [
+    "higher",
+    "kite",
+    "clouds",
+    "flew"
+   ],
+   "answer": 0,
+   "explain": "Higher tells us how the kite flew.",
+   "career": "pilot",
+   "topic": "Grammar"
+  }
+ ],
+ "maths": [
+  {
+   "question": "What is 3/4 of 20?",
+   "options": [
+    "15",
+    "12",
+    "5",
+    "16"
+   ],
+   "answer": 0,
+   "explain": "20 split into 4 parts is 5. Three parts is 15.",
+   "career": "nurse",
+   "topic": "Fractions"
+  },
+  {
+   "question": "Which fraction is the biggest?",
+   "options": [
+    "2/3",
+    "3/5",
+    "1/2",
+    "4/9"
+   ],
+   "answer": 0,
+   "explain": "2/3 is about 0.67, bigger than 0.6, 0.5 and 0.44.",
+   "career": "engineer",
+   "topic": "Fractions"
+  },
+  {
+   "question": "A bun costs J$350 and cheese costs J$420. What is the total?",
+   "options": [
+    "J$770",
+    "J$670",
+    "J$760",
+    "J$870"
+   ],
+   "answer": 0,
+   "explain": "350 plus 420 is 770.",
+   "career": "chef",
+   "topic": "Money"
+  },
+  {
+   "question": "What is the value of the 7 in 4,732?",
+   "options": [
+    "700",
+    "7",
+    "70",
+    "7,000"
+   ],
+   "answer": 0,
+   "explain": "The 7 sits in the hundreds place, so it is worth 700.",
+   "career": "engineer",
+   "topic": "Place value"
+  },
+  {
+   "question": "What is 0.5 as a fraction?",
+   "options": [
+    "1/2",
+    "1/5",
+    "5/1",
+    "1/4"
+   ],
+   "answer": 0,
+   "explain": "0.5 is five tenths, which is the same as one half.",
+   "career": "nurse",
+   "topic": "Decimals"
+  },
+  {
+   "question": "What is 12 × 8?",
+   "options": [
+    "96",
+    "86",
+    "108",
+    "92"
+   ],
+   "answer": 0,
+   "explain": "10 eights is 80, plus 2 eights is 16. Total 96.",
+   "career": "doctor",
+   "topic": "Multiplication"
+  },
+  {
+   "question": "A bus leaves Half Way Tree at 2:45 pm. The trip is 35 minutes. When does it arrive?",
+   "options": [
+    "3:20 pm",
+    "3:10 pm",
+    "3:25 pm",
+    "2:80 pm"
+   ],
+   "answer": 0,
+   "explain": "2:45 plus 15 minutes is 3:00, plus 20 more is 3:20.",
+   "career": "pilot",
+   "topic": "Time"
+  },
+  {
+   "question": "A rectangle is 9 cm long and 4 cm wide. What is its perimeter?",
+   "options": [
+    "26 cm",
+    "36 cm",
+    "13 cm",
+    "22 cm"
+   ],
+   "answer": 0,
+   "explain": "9 + 4 + 9 + 4 = 26 cm.",
+   "career": "farmer",
+   "topic": "Measurement"
+  },
+  {
+   "question": "What is 25% of J$2,000?",
+   "options": [
+    "J$500",
+    "J$250",
+    "J$400",
+    "J$800"
+   ],
+   "answer": 0,
+   "explain": "25% is one quarter. 2,000 ÷ 4 = 500.",
+   "career": "chef",
+   "topic": "Percent"
+  },
+  {
+   "question": "Round 6,481 to the nearest hundred.",
+   "options": [
+    "6,500",
+    "6,400",
+    "6,480",
+    "7,000"
+   ],
+   "answer": 0,
+   "explain": "The tens digit is 8, so round the hundreds up to 6,500.",
+   "career": "farmer",
+   "topic": "Rounding"
+  },
+  {
+   "question": "What is 144 ÷ 12?",
+   "options": [
+    "12",
+    "14",
+    "11",
+    "24"
+   ],
+   "answer": 0,
+   "explain": "12 × 12 = 144, so the answer is 12.",
+   "career": "pilot",
+   "topic": "Division"
+  },
+  {
+   "question": "Which number is prime?",
+   "options": [
+    "13",
+    "15",
+    "21",
+    "27"
+   ],
+   "answer": 0,
+   "explain": "13 can only be divided evenly by 1 and 13.",
+   "career": "developer",
+   "topic": "Number"
+  },
+  {
+   "question": "Kemar ran 70 m, 80 m and 90 m in three tries. What is his average?",
+   "options": [
+    "80 m",
+    "75 m",
+    "85 m",
+    "240 m"
+   ],
+   "answer": 0,
+   "explain": "70 + 80 + 90 = 240, and 240 ÷ 3 = 80.",
+   "career": "athlete",
+   "topic": "Data"
+  },
+  {
+   "question": "What is 1/3 + 1/3?",
+   "options": [
+    "2/3",
+    "2/6",
+    "1/6",
+    "1/9"
+   ],
+   "answer": 0,
+   "explain": "Same bottom number: add the tops. One third plus one third is two thirds.",
+   "career": "nurse",
+   "topic": "Fractions"
+  },
+  {
+   "question": "How many degrees are in a right angle?",
+   "options": [
+    "90°",
+    "180°",
+    "45°",
+    "360°"
+   ],
+   "answer": 0,
+   "explain": "A right angle, like the corner of a book, is 90°.",
+   "career": "engineer",
+   "topic": "Geometry"
+  },
+  {
+   "question": "What is J$5,000 minus J$1,850?",
+   "options": [
+    "J$3,150",
+    "J$3,250",
+    "J$4,150",
+    "J$3,850"
+   ],
+   "answer": 0,
+   "explain": "5,000 minus 2,000 is 3,000. Add back 150: 3,150.",
+   "career": "chef",
+   "topic": "Money"
+  }
+ ]
+}

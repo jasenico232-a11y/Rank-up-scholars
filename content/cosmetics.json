@@ -1,0 +1,515 @@
+{
+ "gear_names": {
+  "scrubs": "Scrubs",
+  "scrubcap": "Scrub cap",
+  "stetho": "Stethoscope",
+  "coat": "White coat",
+  "specs": "Glasses",
+  "vest": "Safety vest",
+  "hardhat": "Hard hat",
+  "dev": "Dev hoodie",
+  "headset": "Dev headset",
+  "robe": "Barrister robe",
+  "wig": "Barrister wig",
+  "chef": "Chef's jacket",
+  "toque": "Chef's hat",
+  "pilot": "Captain's shirt (4 stripes)",
+  "captain": "Captain's cap with gold braid",
+  "overalls": "Overalls",
+  "straw": "Straw hat",
+  "track": "Track kit",
+  "headband": "Headband",
+  "bomber": "Bomber jacket",
+  "studio": "Studio headphones",
+  "pcap": "Cadet cap",
+  "pilot2": "Student pilot shirt (2 stripes)",
+  "pilot3": "First officer shirt (3 stripes) and wings",
+  "flightbag": "Flight bag",
+  "boots": "Rubber boots",
+  "crate": "Harvest crate",
+  "agri": "Farm business polo",
+  "agricap": "Farm cap",
+  "clipboard": "Clipboard",
+  "lanyard": "Staff lanyard",
+  "teach": "Teacher shirt and tie",
+  "cardigan": "Department cardigan",
+  "book": "Textbook",
+  "blazer": "Principal's blazer and crest pin",
+  "folder": "School folder"
+ },
+ "items": [
+  {
+   "id": "top:coral",
+   "cat": "top",
+   "v": "coral",
+   "n": "Coral hoodie",
+   "p": 0
+  },
+  {
+   "id": "top:teal",
+   "cat": "top",
+   "v": "teal",
+   "n": "Teal hoodie",
+   "p": 0
+  },
+  {
+   "id": "top:white",
+   "cat": "top",
+   "v": "white",
+   "n": "Clean white",
+   "p": 120
+  },
+  {
+   "id": "top:night",
+   "cat": "top",
+   "v": "night",
+   "n": "Midnight",
+   "p": 180
+  },
+  {
+   "id": "top:gold",
+   "cat": "top",
+   "v": "gold",
+   "n": "Gold hoodie",
+   "p": 260
+  },
+  {
+   "id": "top:yaad",
+   "cat": "top",
+   "v": "yaad",
+   "n": "Yaad hoodie",
+   "p": 450
+  },
+  {
+   "id": "head:none",
+   "cat": "head",
+   "v": "none",
+   "n": "Nothing",
+   "p": 0
+  },
+  {
+   "id": "head:cap",
+   "cat": "head",
+   "v": "cap",
+   "n": "Snapback",
+   "p": 150
+  },
+  {
+   "id": "head:phones",
+   "cat": "head",
+   "v": "phones",
+   "n": "Headphones",
+   "p": 240
+  },
+  {
+   "id": "head:visor",
+   "cat": "head",
+   "v": "visor",
+   "n": "Focus visor",
+   "p": 320
+  },
+  {
+   "id": "head:crown",
+   "cat": "head",
+   "v": "crown",
+   "n": "Scholar crown",
+   "p": 900
+  },
+  {
+   "id": "extra:none",
+   "cat": "extra",
+   "v": "none",
+   "n": "Nothing",
+   "p": 0
+  },
+  {
+   "id": "extra:pack",
+   "cat": "extra",
+   "v": "pack",
+   "n": "Book bag",
+   "p": 160
+  },
+  {
+   "id": "extra:medal",
+   "cat": "extra",
+   "v": "medal",
+   "n": "Medal chain",
+   "p": 340
+  },
+  {
+   "id": "shoe:white",
+   "cat": "shoe",
+   "v": "white",
+   "n": "Fresh whites",
+   "p": 0
+  },
+  {
+   "id": "shoe:red",
+   "cat": "shoe",
+   "v": "red",
+   "n": "Red runners",
+   "p": 140
+  },
+  {
+   "id": "shoe:glow",
+   "cat": "shoe",
+   "v": "glow",
+   "n": "Glow kicks",
+   "p": 280
+  },
+  {
+   "id": "shoe:gold",
+   "cat": "shoe",
+   "v": "gold",
+   "n": "Gold kicks",
+   "p": 520
+  },
+  {
+   "id": "top:scrubs",
+   "cat": "top",
+   "v": "scrubs",
+   "n": "Scrubs",
+   "career": "nurse"
+  },
+  {
+   "id": "head:scrubcap",
+   "cat": "head",
+   "v": "scrubcap",
+   "n": "Scrub cap",
+   "career": "nurse"
+  },
+  {
+   "id": "extra:stetho",
+   "cat": "extra",
+   "v": "stetho",
+   "n": "Stethoscope",
+   "career": "nurse"
+  },
+  {
+   "id": "top:coat",
+   "cat": "top",
+   "v": "coat",
+   "n": "White coat",
+   "career": "doctor"
+  },
+  {
+   "id": "head:specs",
+   "cat": "head",
+   "v": "specs",
+   "n": "Glasses",
+   "career": "doctor"
+  },
+  {
+   "id": "top:vest",
+   "cat": "top",
+   "v": "vest",
+   "n": "Safety vest",
+   "career": "engineer"
+  },
+  {
+   "id": "head:hardhat",
+   "cat": "head",
+   "v": "hardhat",
+   "n": "Hard hat",
+   "career": "engineer"
+  },
+  {
+   "id": "top:dev",
+   "cat": "top",
+   "v": "dev",
+   "n": "Dev hoodie",
+   "career": "developer"
+  },
+  {
+   "id": "head:headset",
+   "cat": "head",
+   "v": "headset",
+   "n": "Dev headset",
+   "career": "developer"
+  },
+  {
+   "id": "top:robe",
+   "cat": "top",
+   "v": "robe",
+   "n": "Barrister robe",
+   "career": "lawyer"
+  },
+  {
+   "id": "head:wig",
+   "cat": "head",
+   "v": "wig",
+   "n": "Barrister wig",
+   "career": "lawyer"
+  },
+  {
+   "id": "top:chef",
+   "cat": "top",
+   "v": "chef",
+   "n": "Chef's jacket",
+   "career": "chef"
+  },
+  {
+   "id": "head:toque",
+   "cat": "head",
+   "v": "toque",
+   "n": "Chef's hat",
+   "career": "chef"
+  },
+  {
+   "id": "top:pilot",
+   "cat": "top",
+   "v": "pilot",
+   "n": "Captain's shirt (4 stripes)",
+   "career": "pilot"
+  },
+  {
+   "id": "head:captain",
+   "cat": "head",
+   "v": "captain",
+   "n": "Captain's cap with gold braid",
+   "career": "pilot"
+  },
+  {
+   "id": "top:overalls",
+   "cat": "top",
+   "v": "overalls",
+   "n": "Overalls",
+   "career": "farmer"
+  },
+  {
+   "id": "head:straw",
+   "cat": "head",
+   "v": "straw",
+   "n": "Straw hat",
+   "career": "farmer"
+  },
+  {
+   "id": "top:track",
+   "cat": "top",
+   "v": "track",
+   "n": "Track kit",
+   "career": "athlete"
+  },
+  {
+   "id": "head:headband",
+   "cat": "head",
+   "v": "headband",
+   "n": "Headband",
+   "career": "athlete"
+  },
+  {
+   "id": "top:bomber",
+   "cat": "top",
+   "v": "bomber",
+   "n": "Bomber jacket",
+   "career": "producer"
+  },
+  {
+   "id": "head:studio",
+   "cat": "head",
+   "v": "studio",
+   "n": "Studio headphones",
+   "career": "producer"
+  },
+  {
+   "id": "extra:lanyard",
+   "cat": "extra",
+   "v": "lanyard",
+   "n": "Staff lanyard",
+   "career": "teacher"
+  },
+  {
+   "id": "head:pcap",
+   "cat": "head",
+   "v": "pcap",
+   "n": "Cadet cap",
+   "career": "pilot",
+   "lv": 1
+  },
+  {
+   "id": "top:pilot2",
+   "cat": "top",
+   "v": "pilot2",
+   "n": "Student pilot shirt (2 stripes)",
+   "career": "pilot",
+   "lv": 2
+  },
+  {
+   "id": "top:pilot3",
+   "cat": "top",
+   "v": "pilot3",
+   "n": "First officer shirt (3 stripes) and wings",
+   "career": "pilot",
+   "lv": 3
+  },
+  {
+   "id": "extra:flightbag",
+   "cat": "extra",
+   "v": "flightbag",
+   "n": "Flight bag",
+   "career": "pilot",
+   "lv": 4
+  },
+  {
+   "id": "shoe:boots",
+   "cat": "shoe",
+   "v": "boots",
+   "n": "Rubber boots",
+   "career": "farmer",
+   "lv": 2
+  },
+  {
+   "id": "extra:crate",
+   "cat": "extra",
+   "v": "crate",
+   "n": "Harvest crate",
+   "career": "farmer",
+   "lv": 3
+  },
+  {
+   "id": "top:agri",
+   "cat": "top",
+   "v": "agri",
+   "n": "Farm business polo",
+   "career": "farmer",
+   "lv": 4
+  },
+  {
+   "id": "head:agricap",
+   "cat": "head",
+   "v": "agricap",
+   "n": "Farm cap",
+   "career": "farmer",
+   "lv": 4
+  },
+  {
+   "id": "extra:clipboard",
+   "cat": "extra",
+   "v": "clipboard",
+   "n": "Clipboard",
+   "career": "farmer",
+   "lv": 4
+  },
+  {
+   "id": "top:teach",
+   "cat": "top",
+   "v": "teach",
+   "n": "Teacher shirt and tie",
+   "career": "teacher",
+   "lv": 2
+  },
+  {
+   "id": "top:cardigan",
+   "cat": "top",
+   "v": "cardigan",
+   "n": "Department cardigan",
+   "career": "teacher",
+   "lv": 3
+  },
+  {
+   "id": "extra:book",
+   "cat": "extra",
+   "v": "book",
+   "n": "Textbook",
+   "career": "teacher",
+   "lv": 3
+  },
+  {
+   "id": "top:blazer",
+   "cat": "top",
+   "v": "blazer",
+   "n": "Principal's blazer and crest pin",
+   "career": "teacher",
+   "lv": 4
+  },
+  {
+   "id": "extra:folder",
+   "cat": "extra",
+   "v": "folder",
+   "n": "School folder",
+   "career": "teacher",
+   "lv": 4
+  }
+ ],
+ "tiers": [
+  {
+   "n": "Bronze",
+   "c": "#d0844e"
+  },
+  {
+   "n": "Silver",
+   "c": "#c4d0db"
+  },
+  {
+   "n": "Gold",
+   "c": "#ffc93c"
+  },
+  {
+   "n": "Platinum",
+   "c": "#4fd8c8"
+  },
+  {
+   "n": "Diamond",
+   "c": "#86bcff"
+  },
+  {
+   "n": "Legend",
+   "c": "#ff5d4a"
+  }
+ ],
+ "modes": [
+  {
+   "id": "reading",
+   "n": "Word Power",
+   "s": "Reading, spelling and grammar",
+   "g": "Grades 3 to 5",
+   "c": "#3ee0c8"
+  },
+  {
+   "id": "maths",
+   "n": "Number Rush",
+   "s": "PEP style maths",
+   "g": "Grades 4 to 6",
+   "c": "#ffc93c"
+  },
+  {
+   "id": "career",
+   "n": "Career Ops",
+   "s": "Real jobs, real problems",
+   "g": "Grades 5 to 7",
+   "c": "#ff5d4a"
+  }
+ ],
+ "quests": [
+  {
+   "k": "matches",
+   "n": "Finish 2 matches",
+   "g": 2
+  },
+  {
+   "k": "correct",
+   "n": "Get 12 answers right",
+   "g": 12
+  },
+  {
+   "k": "streak3",
+   "n": "Hit a 3 answer streak",
+   "g": 1
+  },
+  {
+   "k": "goal",
+   "n": "Answer 3 questions for your dream job",
+   "g": 3
+  },
+  {
+   "k": "review",
+   "n": "Play a weak spots match",
+   "g": 1
+  },
+  {
+   "k": "cup",
+   "n": "Play a Cup match",
+   "g": 1
+  }
+ ]
+}

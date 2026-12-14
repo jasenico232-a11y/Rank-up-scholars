@@ -1,0 +1,2339 @@
+{
+ "university_note": "Most UWI degrees need at least 5 CSEC passes (grades I to III) including English A, and most three-year degrees also want 2 CAPE subjects with both units. Each programme adds its own subjects on top.",
+ "careers": [
+  {
+   "id": "nurse",
+   "name": "Nurse",
+   "colour": "#ff7b8a",
+   "summary": "Look after patients and get every dose right.",
+   "mission_intro": "Ward 3 at the children's hospital is busy today. Check doses, read the charts and keep every patient safe.",
+   "outfit_line": "Scrubs, scrub cap and stethoscope",
+   "level1_gear": {
+    "top": "scrubs",
+    "head": "scrubcap",
+    "extra": "stetho"
+   },
+   "guide": {
+    "day": "Nurses check on patients, give medicine at the right times, take temperatures and blood pressure, and explain things to worried families. Shifts can be long and busy, and every small detail matters.",
+    "fit": [
+     "Do you like helping people feel better?",
+     "Can you stay calm when things get busy?",
+     "Do you enjoy learning how the body works?"
+    ],
+    "subj": [
+     "English A",
+     "Mathematics",
+     "Biology",
+     "Chemistry"
+    ],
+    "after": "Study nursing (a BSc in Nursing) at a university or nursing school, then pass the licence exam to become a Registered Nurse.",
+    "job": "Staff nurse at a hospital or health centre. Later you can specialise, for example in children's care or emergencies.",
+    "skills": [
+     "Fractions",
+     "Decimals",
+     "Doses",
+     "Time"
+    ],
+    "cape": [
+     "Biology",
+     "Chemistry",
+     "Physics or Pure Mathematics"
+    ],
+    "uni": "UWI's BSc Nursing looks for 6 CSEC passes, including English A, Mathematics or Physics, Biology or Human and Social Biology and one more science, plus 2 CAPE subjects (both units), one of them Mathematics, Physics or Biology."
+   },
+   "ladder": [
+    {
+     "level": 1,
+     "title": "Nurse",
+     "intro": "Ward 3 at the children's hospital is busy today. Check doses, read the charts and keep every patient safe.",
+     "gear": {
+      "top": "scrubs",
+      "head": "scrubcap",
+      "extra": "stetho"
+     },
+     "pass_mark": 4,
+     "skill_gate": null,
+     "questions": [
+      {
+       "question": "A patient takes 2 tablets, 3 times a day. How many tablets is that each day?",
+       "options": [
+        "6",
+        "5",
+        "8",
+        "3"
+       ],
+       "answer": 0,
+       "explain": "2 tablets × 3 times = 6 tablets a day.",
+       "career": "nurse",
+       "topic": "Doses"
+      },
+      {
+       "question": "About what is normal body temperature?",
+       "options": [
+        "37°C",
+        "27°C",
+        "47°C",
+        "12°C"
+       ],
+       "answer": 0,
+       "explain": "Most healthy people sit around 37°C.",
+       "career": "nurse",
+       "topic": "Body"
+      },
+      {
+       "question": "A drip gives 50 ml every hour. How much does it give in 4 hours?",
+       "options": [
+        "200 ml",
+        "150 ml",
+        "54 ml",
+        "400 ml"
+       ],
+       "answer": 0,
+       "explain": "50 ml × 4 hours = 200 ml.",
+       "career": "nurse",
+       "topic": "Doses"
+      },
+      {
+       "question": "Why do nurses wash their hands before touching a patient?",
+       "options": [
+        "to stop germs spreading",
+        "to look neat",
+        "to warm their hands",
+        "to save soap"
+       ],
+       "answer": 0,
+       "explain": "Clean hands stop germs from passing from one patient to the next.",
+       "career": "nurse",
+       "topic": "Health"
+      },
+      {
+       "question": "A medicine dose is 5 ml. The spoon holds 2.5 ml. How many spoons is that?",
+       "options": [
+        "2",
+        "3",
+        "5",
+        "1"
+       ],
+       "answer": 0,
+       "explain": "2.5 ml + 2.5 ml = 5 ml, so 2 spoons.",
+       "career": "nurse",
+       "topic": "Decimals"
+      },
+      {
+       "question": "A patient gets medicine at 8:00 am and then every 6 hours. When is the next dose?",
+       "options": [
+        "2:00 pm",
+        "12:00 pm",
+        "6:00 pm",
+        "1:00 pm"
+       ],
+       "answer": 0,
+       "explain": "8:00 am plus 6 hours is 2:00 pm.",
+       "career": "nurse",
+       "topic": "Time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "name": "Doctor",
+   "colour": "#ff9aa8",
+   "summary": "Work out what is wrong and help people heal.",
+   "mission_intro": "Clinic day in Mandeville. Learn how the body works so you can help each patient who walks in.",
+   "outfit_line": "White coat, glasses and stethoscope",
+   "level1_gear": {
+    "top": "coat",
+    "head": "specs",
+    "extra": "stetho"
+   },
+   "guide": {
+    "day": "Doctors listen to patients, work out what is wrong, order tests and decide on treatment. They keep learning their whole career because medicine keeps changing.",
+    "fit": [
+     "Do you like solving puzzles?",
+     "Are you ready to study for many years?",
+     "Do you like science, especially the body?"
+    ],
+    "subj": [
+     "English A",
+     "Mathematics",
+     "Biology",
+     "Chemistry",
+     "Physics"
+    ],
+    "after": "Study medicine (MBBS) at university, then work as an intern in a hospital before you practise on your own.",
+    "job": "Junior doctor in a hospital, then a family doctor or a specialist such as a surgeon or a children's doctor.",
+    "skills": [
+     "Body",
+     "Tools",
+     "Multiplication",
+     "Comprehension"
+    ],
+    "cape": [
+     "Biology",
+     "Chemistry",
+     "Physics or Pure Mathematics"
+    ],
+    "uni": "UWI's MBBS (medicine) needs CSEC English A, Mathematics, Biology, Chemistry and Physics, plus CAPE Biology, Chemistry and one other subject, both units each. Places are very competitive."
+   },
+   "ladder": [
+    {
+     "level": 1,
+     "title": "Doctor",
+     "intro": "Clinic day in Mandeville. Learn how the body works so you can help each patient who walks in.",
+     "gear": {
+      "top": "coat",
+      "head": "specs",
+      "extra": "stetho"
+     },
+     "pass_mark": 4,
+     "skill_gate": null,
+     "questions": [
+      {
+       "question": "Which organ pumps blood around your body?",
+       "options": [
+        "heart",
+        "lungs",
+        "liver",
+        "stomach"
+       ],
+       "answer": 0,
+       "explain": "The heart is a strong muscle that pumps blood everywhere.",
+       "career": "doctor",
+       "topic": "Body"
+      },
+      {
+       "question": "Which body parts help you breathe?",
+       "options": [
+        "lungs",
+        "kidneys",
+        "bones",
+        "ears"
+       ],
+       "answer": 0,
+       "explain": "Your lungs take in air and bring oxygen into your blood.",
+       "career": "doctor",
+       "topic": "Body"
+      },
+      {
+       "question": "How many bones does an adult have?",
+       "options": [
+        "206",
+        "106",
+        "26",
+        "306"
+       ],
+       "answer": 0,
+       "explain": "An adult skeleton has 206 bones.",
+       "career": "doctor",
+       "topic": "Body"
+      },
+      {
+       "question": "A doctor sees 4 patients every hour for 6 hours. How many patients is that?",
+       "options": [
+        "24",
+        "10",
+        "20",
+        "46"
+       ],
+       "answer": 0,
+       "explain": "4 × 6 = 24 patients.",
+       "career": "doctor",
+       "topic": "Multiplication"
+      },
+      {
+       "question": "What tool does a doctor use to listen to your heart?",
+       "options": [
+        "stethoscope",
+        "telescope",
+        "thermometer",
+        "microscope"
+       ],
+       "answer": 0,
+       "explain": "A stethoscope carries the sound of your heartbeat to the doctor's ears.",
+       "career": "doctor",
+       "topic": "Tools"
+      },
+      {
+       "question": "Germs are too small to see. What lets scientists see them?",
+       "options": [
+        "microscope",
+        "mirror",
+        "magnet",
+        "ruler"
+       ],
+       "answer": 0,
+       "explain": "A microscope makes tiny things look much bigger.",
+       "career": "doctor",
+       "topic": "Tools"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "engineer",
+   "name": "Engineer",
+   "colour": "#ffc93c",
+   "summary": "Design roads, bridges and buildings that last.",
+   "mission_intro": "A new bridge is going up over the Rio Cobre. Check the loads, the plans and the materials.",
+   "outfit_line": "Hard hat and safety vest",
+   "level1_gear": {
+    "top": "vest",
+    "head": "hardhat"
+   },
+   "guide": {
+    "day": "Engineers plan and build roads, bridges, buildings and machines. They draw plans, test ideas, check safety and visit sites in a hard hat to see the work happen.",
+    "fit": [
+     "Do you like building or fixing things?",
+     "Do you enjoy maths puzzles?",
+     "Do you wonder how bridges and buildings stay up?"
+    ],
+    "subj": [
+     "English A",
+     "Mathematics",
+     "Physics",
+     "Technical Drawing",
+     "Information Technology"
+    ],
+    "after": "Study engineering (civil, electrical or mechanical) at a university such as UTech or UWI, then train on real projects.",
+    "job": "Junior engineer on a building or road project, then a project lead or your own firm.",
+    "skills": [
+     "Fractions",
+     "Geometry",
+     "Measurement",
+     "Loads"
+    ],
+    "cape": [
+     "Pure Mathematics",
+     "Physics",
+     "Chemistry"
+    ],
+    "uni": "UWI engineering asks for CAPE Mathematics and Physics, both units. UTech's engineering degrees look for CSEC English A, Mathematics and Physics, and some also want CAPE Mathematics and Physics."
+   },
+   "ladder": [
+    {
+     "level": 1,
+     "title": "Engineer",
+     "intro": "A new bridge is going up over the Rio Cobre. Check the loads, the plans and the materials.",
+     "gear": {
+      "top": "vest",
+      "head": "hardhat"
+     },
+     "pass_mark": 4,
+     "skill_gate": null,
+     "questions": [
+      {
+       "question": "A bridge can safely hold 40 tonnes. Each truck weighs 12 tonnes. How many trucks can cross at once?",
+       "options": [
+        "3",
+        "4",
+        "2",
+        "5"
+       ],
+       "answer": 0,
+       "explain": "3 trucks is 36 tonnes. 4 would be 48, too heavy.",
+       "career": "engineer",
+       "topic": "Loads"
+      },
+      {
+       "question": "Which shape do engineers use most to make bridges strong?",
+       "options": [
+        "triangle",
+        "circle",
+        "square",
+        "star"
+       ],
+       "answer": 0,
+       "explain": "Triangles do not bend out of shape under weight.",
+       "career": "engineer",
+       "topic": "Geometry"
+      },
+      {
+       "question": "A wall is 5 m long. Each block is 0.5 m long. How many blocks fit in one row?",
+       "options": [
+        "10",
+        "5",
+        "25",
+        "2"
+       ],
+       "answer": 0,
+       "explain": "5 ÷ 0.5 = 10 blocks.",
+       "career": "engineer",
+       "topic": "Measurement"
+      },
+      {
+       "question": "Which material lets electricity flow through it?",
+       "options": [
+        "copper",
+        "wood",
+        "plastic",
+        "rubber"
+       ],
+       "answer": 0,
+       "explain": "Metals like copper carry electricity. That is why wires use copper.",
+       "career": "engineer",
+       "topic": "Science"
+      },
+      {
+       "question": "On a plan, 1 cm stands for 2 m. A line is 5 cm long. How long is it in real life?",
+       "options": [
+        "10 m",
+        "7 m",
+        "5 m",
+        "2.5 m"
+       ],
+       "answer": 0,
+       "explain": "5 cm × 2 m = 10 m.",
+       "career": "engineer",
+       "topic": "Measurement"
+      },
+      {
+       "question": "Why do engineers test a model before building?",
+       "options": [
+        "to find problems early",
+        "to waste time",
+        "to paint it",
+        "to make it heavier"
+       ],
+       "answer": 0,
+       "explain": "Testing a small model is cheaper than fixing a real bridge.",
+       "career": "engineer",
+       "topic": "Loads"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "developer",
+   "name": "Software developer",
+   "colour": "#3ee0c8",
+   "summary": "Build the apps and websites people use every day.",
+   "mission_intro": "The school app has bugs. Read the code, fix the logic and keep everyone's data safe.",
+   "outfit_line": "Dev hoodie and headset",
+   "level1_gear": {
+    "top": "dev",
+    "head": "headset"
+   },
+   "guide": {
+    "day": "Developers write the code behind apps, games and websites. They plan features, fix bugs, test their work and team up with designers. Many can work from anywhere with a laptop.",
+    "fit": [
+     "Do you like computers and games?",
+     "Do you keep trying when something does not work the first time?",
+     "Do you like making things other people use?"
+    ],
+    "subj": [
+     "English A",
+     "Mathematics",
+     "Information Technology",
+     "Physics"
+    ],
+    "after": "Study computer science or IT at university or college, or join a coding programme. Many developers also teach themselves and build a portfolio of projects.",
+    "job": "Junior developer at a tech company or agency, or building apps for your own clients.",
+    "skills": [
+     "Coding",
+     "Web",
+     "Spelling",
+     "Number"
+    ],
+    "cape": [
+     "Computer Science",
+     "Pure Mathematics",
+     "Physics"
+    ],
+    "uni": "Computing degrees usually look for CSEC English A, Mathematics and Information Technology. CAPE Computer Science and Pure Mathematics give you a strong start."
+   },
+   "ladder": [
+    {
+     "level": 1,
+     "title": "Software developer",
+     "intro": "The school app has bugs. Read the code, fix the logic and keep everyone's data safe.",
+     "gear": {
+      "top": "dev",
+      "head": "headset"
+     },
+     "pass_mark": 4,
+     "skill_gate": null,
+     "questions": [
+      {
+       "question": "In coding, what is a \"bug\"?",
+       "options": [
+        "a mistake in a program",
+        "a fast computer",
+        "a new app",
+        "a keyboard"
+       ],
+       "answer": 0,
+       "explain": "Developers call a mistake in code a bug, then they fix it.",
+       "career": "developer",
+       "topic": "Coding"
+      },
+      {
+       "question": "What does a website need so people can find it by name?",
+       "options": [
+        "a domain name",
+        "a printer",
+        "a camera",
+        "a cable"
+       ],
+       "answer": 0,
+       "explain": "A domain name, like a street address, tells browsers where the site lives.",
+       "career": "developer",
+       "topic": "Web"
+      },
+      {
+       "question": "A program says \"jump\" 3 times, then \"jump\" 2 more times. How many jumps?",
+       "options": [
+        "5",
+        "6",
+        "3",
+        "32"
+       ],
+       "answer": 0,
+       "explain": "3 + 2 = 5 jumps.",
+       "career": "developer",
+       "topic": "Coding"
+      },
+      {
+       "question": "Which password is the hardest to guess?",
+       "options": [
+        "Mango!Run27",
+        "1234",
+        "password",
+        "jason"
+       ],
+       "answer": 0,
+       "explain": "Long passwords with letters, numbers and symbols are hardest to guess.",
+       "career": "developer",
+       "topic": "Web"
+      },
+      {
+       "question": "The code says score = score + 10. The score was 40. What is it now?",
+       "options": [
+        "50",
+        "40",
+        "10",
+        "410"
+       ],
+       "answer": 0,
+       "explain": "40 + 10 = 50. The computer adds 10 to the old score.",
+       "career": "developer",
+       "topic": "Coding"
+      },
+      {
+       "question": "What is an algorithm?",
+       "options": [
+        "step by step instructions to solve a problem",
+        "a type of computer",
+        "a website",
+        "a game controller"
+       ],
+       "answer": 0,
+       "explain": "An algorithm is a clear list of steps, like a recipe for a computer.",
+       "career": "developer",
+       "topic": "Coding"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lawyer",
+   "name": "Lawyer",
+   "colour": "#86bcff",
+   "summary": "Read closely, argue clearly and stand up for people.",
+   "mission_intro": "Your first case in court. Read the rules closely, separate fact from opinion and protect your client.",
+   "outfit_line": "Barrister wig and robe with white bands",
+   "level1_gear": {
+    "top": "robe",
+    "head": "wig"
+   },
+   "guide": {
+    "day": "Lawyers give people advice about the law, write and check contracts, and argue cases in court. They read a lot, write clearly and stand up for their clients.",
+    "fit": [
+     "Do you like reading and asking questions?",
+     "Do you enjoy a good argument, with reasons?",
+     "Do you care about what is fair?"
+    ],
+    "subj": [
+     "English A",
+     "English B (Literature)",
+     "Mathematics",
+     "History",
+     "Principles of Business"
+    ],
+    "after": "Study law (an LLB) at university, then attend the Norman Manley Law School for the Legal Education Certificate before being called to the bar.",
+    "job": "Junior attorney at law at a firm or in government, then your own practice. Some lawyers later become judges.",
+    "skills": [
+     "Comprehension",
+     "Grammar",
+     "Vocabulary",
+     "Fact or opinion"
+    ],
+    "cape": [
+     "Law",
+     "Literatures in English",
+     "History",
+     "Communication Studies",
+     "Caribbean Studies"
+    ],
+    "uni": "UWI Law asks for at least 5 CSEC passes plus 2 CAPE subjects (both units). No subjects are set, but places are competitive, so high grades matter."
+   },
+   "ladder": [
+    {
+     "level": 1,
+     "title": "Lawyer",
+     "intro": "Your first case in court. Read the rules closely, separate fact from opinion and protect your client.",
+     "gear": {
+      "top": "robe",
+      "head": "wig"
+     },
+     "pass_mark": 4,
+     "skill_gate": null,
+     "questions": [
+      {
+       "question": "What is a contract?",
+       "options": [
+        "an agreement the law can enforce",
+        "a type of court",
+        "a police report",
+        "a school rule"
+       ],
+       "answer": 0,
+       "explain": "A contract is a promise between people that the law will back up.",
+       "career": "lawyer",
+       "topic": "Vocabulary"
+      },
+      {
+       "question": "In court, what does a witness do?",
+       "options": [
+        "tells what they saw",
+        "decides the sentence",
+        "writes the law",
+        "guards the door"
+       ],
+       "answer": 0,
+       "explain": "A witness tells the court what they saw or know.",
+       "career": "lawyer",
+       "topic": "Comprehension"
+      },
+      {
+       "question": "The rule says: \"No dogs in the park after 6 pm.\" Can a dog be in the park at 5 pm?",
+       "options": [
+        "Yes",
+        "No",
+        "Only on Sunday",
+        "Only small dogs"
+       ],
+       "answer": 0,
+       "explain": "5 pm is before 6 pm, so the rule does not stop it. Lawyers read rules exactly.",
+       "career": "lawyer",
+       "topic": "Comprehension"
+      },
+      {
+       "question": "What does a judge do?",
+       "options": [
+        "decides the case fairly",
+        "sells tickets",
+        "arrests people",
+        "writes the newspaper"
+       ],
+       "answer": 0,
+       "explain": "A judge listens to both sides and decides fairly.",
+       "career": "lawyer",
+       "topic": "Vocabulary"
+      },
+      {
+       "question": "Which of these is a fact, not an opinion?",
+       "options": [
+        "The match started at 3 pm.",
+        "Mangoes are the best fruit.",
+        "Blue is the nicest colour.",
+        "Football is boring."
+       ],
+       "answer": 0,
+       "explain": "A fact can be checked. Opinions are what someone thinks.",
+       "career": "lawyer",
+       "topic": "Fact or opinion"
+      },
+      {
+       "question": "A lawyer must keep a client's private information secret. This is called…",
+       "options": [
+        "confidentiality",
+        "gossip",
+        "evidence",
+        "a verdict"
+       ],
+       "answer": 0,
+       "explain": "Confidentiality means keeping private things private.",
+       "career": "lawyer",
+       "topic": "Vocabulary"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chef",
+   "name": "Chef",
+   "colour": "#ff9a4d",
+   "summary": "Scale recipes, cost a menu and run a busy kitchen.",
+   "mission_intro": "Dinner rush at a restaurant in Ocho Rios. Scale the recipes, time the oven and keep the kitchen safe.",
+   "outfit_line": "Chef's jacket and tall hat",
+   "level1_gear": {
+    "top": "chef",
+    "head": "toque"
+   },
+   "guide": {
+    "day": "Chefs plan menus, cook, taste and keep a kitchen running. They cost every plate, order food and keep everything clean and safe, often while it is very busy.",
+    "fit": [
+     "Do you like cooking or trying new food?",
+     "Can you work fast with a team?",
+     "Do you like being creative?"
+    ],
+    "subj": [
+     "English A",
+     "Mathematics",
+     "Food and Nutrition",
+     "Principles of Business"
+    ],
+    "after": "Train in culinary arts at a college or a HEART/NSTA Trust programme, then work your way up in a kitchen.",
+    "job": "Line cook at a hotel or restaurant, then head chef or your own food business.",
+    "skills": [
+     "Money",
+     "Percent",
+     "Scaling",
+     "Measurement"
+    ],
+    "cape": [
+     "Food and Nutrition",
+     "Management of Business",
+     "Communication Studies"
+    ],
+    "uni": "Culinary and hospitality programmes usually look for CSEC English A and Mathematics. CAPE Food and Nutrition and Management of Business help if you want a degree too."
+   },
+   "ladder": [
+    {
+     "level": 1,
+     "title": "Chef",
+     "intro": "Dinner rush at a restaurant in Ocho Rios. Scale the recipes, time the oven and keep the kitchen safe.",
+     "gear": {
+      "top": "chef",
+      "head": "toque"
+     },
+     "pass_mark": 4,
+     "skill_gate": null,
+     "questions": [
+      {
+       "question": "A rice recipe for 4 people needs 2 cups. How many cups for 8 people?",
+       "options": [
+        "4",
+        "3",
+        "6",
+        "8"
+       ],
+       "answer": 0,
+       "explain": "Twice the people means twice the rice: 4 cups.",
+       "career": "chef",
+       "topic": "Scaling"
+      },
+      {
+       "question": "A chef spends J$600 on food and sells 10 plates at J$150. What is the profit?",
+       "options": [
+        "J$900",
+        "J$1,500",
+        "J$600",
+        "J$750"
+       ],
+       "answer": 0,
+       "explain": "Sales are 10 × 150 = 1,500. Minus 600 cost leaves 900.",
+       "career": "chef",
+       "topic": "Money"
+      },
+      {
+       "question": "A cake goes in the oven at 4:30 pm and bakes for 45 minutes. When does it come out?",
+       "options": [
+        "5:15 pm",
+        "5:00 pm",
+        "4:75 pm",
+        "5:30 pm"
+       ],
+       "answer": 0,
+       "explain": "4:30 plus 30 minutes is 5:00, plus 15 more is 5:15.",
+       "career": "chef",
+       "topic": "Time"
+      },
+      {
+       "question": "Why should raw chicken be kept away from fruit?",
+       "options": [
+        "to stop germs spreading",
+        "it looks nicer",
+        "fruit gets heavy",
+        "to save space"
+       ],
+       "answer": 0,
+       "explain": "Raw meat can carry germs that make people sick.",
+       "career": "chef",
+       "topic": "Health"
+      },
+      {
+       "question": "How many grams are in 1 kilogram?",
+       "options": [
+        "1,000",
+        "100",
+        "10",
+        "10,000"
+       ],
+       "answer": 0,
+       "explain": "Kilo means a thousand, so 1 kg = 1,000 g.",
+       "career": "chef",
+       "topic": "Measurement"
+      },
+      {
+       "question": "Each guest gets 3 dumplings. There are 12 guests. How many dumplings?",
+       "options": [
+        "36",
+        "15",
+        "30",
+        "24"
+       ],
+       "answer": 0,
+       "explain": "3 × 12 = 36 dumplings.",
+       "career": "chef",
+       "topic": "Scaling"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pilot",
+   "name": "Pilot",
+   "colour": "#c7a6ff",
+   "summary": "Plan flights with speed, time and distance.",
+   "mission_intro": "Flight from Kingston to Miami. Plan the time, the distance and the seats before take off.",
+   "outfit_line": "Captain's hat and uniform",
+   "level1_gear": {
+    "top": "pilot",
+    "head": "captain"
+   },
+   "guide": {
+    "day": "Pilots check the weather, plan the route and fuel, then fly the plane safely with their co-pilot. They follow checklists and talk to air traffic control the whole way.",
+    "fit": [
+     "Do you love planes and travel?",
+     "Can you follow steps carefully?",
+     "Do you stay calm under pressure?"
+    ],
+    "subj": [
+     "English A",
+     "Mathematics",
+     "Physics",
+     "Geography"
+    ],
+    "after": "Go to flight school to earn your pilot licences and build up flying hours. Some pilots also study aviation or science at university.",
+    "job": "First officer (co-pilot) at an airline or charter company, then captain.",
+    "skills": [
+     "Time",
+     "Speed",
+     "Navigation",
+     "Division"
+    ],
+    "cape": [
+     "Physics",
+     "Pure Mathematics",
+     "Geography"
+    ],
+    "uni": "Flight schools look for strong CSEC English A, Mathematics and Physics. If you also want a degree in aviation or science, CAPE Physics and Mathematics are the usual choices."
+   },
+   "ladder": [
+    {
+     "level": 1,
+     "title": "Cadet",
+     "intro": "Ground school at a flight school. Learn the basics every pilot uses: time, direction and seats.",
+     "gear": {
+      "head": "pcap"
+     },
+     "pass_mark": 4,
+     "skill_gate": null,
+     "questions": [
+      {
+       "question": "A plane flies 600 km every hour. How far does it go in 2 hours?",
+       "options": [
+        "1,200 km",
+        "600 km",
+        "1,000 km",
+        "800 km"
+       ],
+       "answer": 0,
+       "explain": "600 × 2 = 1,200 km.",
+       "career": "pilot",
+       "topic": "Speed"
+      },
+      {
+       "question": "On the 24-hour clock, what is 15:30?",
+       "options": [
+        "3:30 pm",
+        "5:30 pm",
+        "1:30 pm",
+        "3:30 am"
+       ],
+       "answer": 0,
+       "explain": "15 minus 12 is 3, so 15:30 is 3:30 pm.",
+       "career": "pilot",
+       "topic": "Time"
+      },
+      {
+       "question": "A flight leaves at 9:15 am and takes 2 hours (no time change). When does it land?",
+       "options": [
+        "11:15 am",
+        "10:15 am",
+        "11:30 am",
+        "9:17 am"
+       ],
+       "answer": 0,
+       "explain": "9:15 plus 2 hours is 11:15.",
+       "career": "pilot",
+       "topic": "Time"
+      },
+      {
+       "question": "Which way does a compass needle point?",
+       "options": [
+        "north",
+        "south",
+        "east",
+        "down"
+       ],
+       "answer": 0,
+       "explain": "A compass needle points north, which helps pilots find their way.",
+       "career": "pilot",
+       "topic": "Navigation"
+      },
+      {
+       "question": "A plane has 180 seats and 150 people on board. How many seats are empty?",
+       "options": [
+        "30",
+        "20",
+        "40",
+        "330"
+       ],
+       "answer": 0,
+       "explain": "180 minus 150 = 30 empty seats.",
+       "career": "pilot",
+       "topic": "Division"
+      },
+      {
+       "question": "Why do pilots check the weather before flying?",
+       "options": [
+        "to keep everyone safe",
+        "to choose snacks",
+        "to pick music",
+        "to count bags"
+       ],
+       "answer": 0,
+       "explain": "Storms and strong winds change how a plane should fly.",
+       "career": "pilot",
+       "topic": "Navigation"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "title": "Student pilot",
+     "intro": "Your first lessons in a small training plane. Plan short flights, check the fuel and do the walk-around.",
+     "gear": {
+      "top": "pilot2"
+     },
+     "pass_mark": 5,
+     "skill_gate": null,
+     "questions": [
+      {
+       "question": "In the pilot alphabet, how is the letter J said?",
+       "options": [
+        "Juliett",
+        "Jamaica",
+        "Jelly",
+        "Joker"
+       ],
+       "answer": 0,
+       "explain": "Pilots spell with the phonetic alphabet so letters are never mixed up on the radio. J is Juliett.",
+       "career": "pilot",
+       "topic": "Navigation"
+      },
+      {
+       "question": "A training plane flies at 180 km per hour. How long does it take to fly 90 km?",
+       "options": [
+        "30 minutes",
+        "2 hours",
+        "90 minutes",
+        "15 minutes"
+       ],
+       "answer": 0,
+       "explain": "90 km is half of 180 km, so it takes half an hour.",
+       "career": "pilot",
+       "topic": "Speed"
+      },
+      {
+       "question": "Runway numbers come from compass directions. Which way does Runway 09 point?",
+       "options": [
+        "East",
+        "North",
+        "West",
+        "South"
+       ],
+       "answer": 0,
+       "explain": "09 means about 090 degrees on the compass, which is east.",
+       "career": "pilot",
+       "topic": "Navigation"
+      },
+      {
+       "question": "A small plane burns 40 litres of fuel every hour. How much does a 3 hour flight use?",
+       "options": [
+        "120 litres",
+        "43 litres",
+        "80 litres",
+        "160 litres"
+       ],
+       "answer": 0,
+       "explain": "40 litres × 3 hours = 120 litres.",
+       "career": "pilot",
+       "topic": "Multiplication"
+      },
+      {
+       "question": "Why must pilots carry more fuel than the trip needs?",
+       "options": [
+        "In case they must land somewhere else",
+        "To make the plane heavier",
+        "To sell it later",
+        "To clean the engine"
+       ],
+       "answer": 0,
+       "explain": "Weather or a closed runway can force a pilot to fly on to another airport.",
+       "career": "pilot",
+       "topic": "Safety"
+      },
+      {
+       "question": "Before every flight, the pilot walks around the plane checking it. What is this called?",
+       "options": [
+        "A pre-flight inspection",
+        "A landing",
+        "A take off",
+        "A boarding call"
+       ],
+       "answer": 0,
+       "explain": "The walk-around catches problems on the ground, where they are safe to fix.",
+       "career": "pilot",
+       "topic": "Safety"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "title": "First officer",
+     "intro": "You sit in the right seat of an airliner. Watch the weather, run the checklists and manage the climb.",
+     "gear": {
+      "top": "pilot3"
+     },
+     "pass_mark": 5,
+     "skill_gate": {
+      "topics": [
+       "Time",
+       "Speed"
+      ],
+      "acc": 70,
+      "min": 4
+     },
+     "questions": [
+      {
+       "question": "Why do planes take off into the wind?",
+       "options": [
+        "They lift off in a shorter distance",
+        "They fly upside down",
+        "They use more fuel",
+        "They land faster"
+       ],
+       "answer": 0,
+       "explain": "A headwind sends more air over the wings, so the plane gets airborne sooner.",
+       "career": "pilot",
+       "topic": "Science"
+      },
+      {
+       "question": "What does the altimeter in the cockpit show?",
+       "options": [
+        "How high the plane is",
+        "How fast it is going",
+        "How much fuel is left",
+        "The time"
+       ],
+       "answer": 0,
+       "explain": "Alti means height. The altimeter shows the plane's height.",
+       "career": "pilot",
+       "topic": "Navigation"
+      },
+      {
+       "question": "A jet climbs 1,500 feet every minute. How long does it take to reach 9,000 feet?",
+       "options": [
+        "6 minutes",
+        "4 minutes",
+        "7.5 minutes",
+        "15 minutes"
+       ],
+       "answer": 0,
+       "explain": "9,000 ÷ 1,500 = 6 minutes.",
+       "career": "pilot",
+       "topic": "Division"
+      },
+      {
+       "question": "Which tall storm clouds do pilots fly around because they can be dangerous?",
+       "options": [
+        "Cumulonimbus",
+        "Cirrus",
+        "Fog",
+        "Stratus"
+       ],
+       "answer": 0,
+       "explain": "Cumulonimbus clouds bring thunderstorms, strong winds and turbulence.",
+       "career": "pilot",
+       "topic": "Science"
+      },
+      {
+       "question": "Why do the two pilots read checklists out loud together?",
+       "options": [
+        "So no step is missed",
+        "To practise reading",
+        "To pass the time",
+        "To wake the passengers"
+       ],
+       "answer": 0,
+       "explain": "One reads and one checks. Two people catch mistakes one person might miss.",
+       "career": "pilot",
+       "topic": "Safety"
+      },
+      {
+       "question": "A jet has 6,000 kg of fuel and burns 1,500 kg an hour. It must land with at least 1,500 kg left. What is the longest it can fly?",
+       "options": [
+        "3 hours",
+        "4 hours",
+        "2 hours",
+        "5 hours"
+       ],
+       "answer": 0,
+       "explain": "Keeping 1,500 kg leaves 4,500 kg to use. 4,500 ÷ 1,500 = 3 hours.",
+       "career": "pilot",
+       "topic": "Division"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "title": "Captain",
+     "intro": "You command the flight out of Kingston. Plan the route, the fuel and the passengers, and make the safety calls.",
+     "gear": {
+      "top": "pilot",
+      "head": "captain",
+      "extra": "flightbag"
+     },
+     "pass_mark": 5,
+     "skill_gate": {
+      "topics": [
+       "Time",
+       "Speed",
+       "Division"
+      ],
+      "acc": 70,
+      "min": 6
+     },
+     "questions": [
+      {
+       "question": "Kingston to Toronto is about 2,800 km. The jet cruises at 800 km per hour. About how long is the flight?",
+       "options": [
+        "3.5 hours",
+        "2 hours",
+        "5 hours",
+        "8 hours"
+       ],
+       "answer": 0,
+       "explain": "2,800 ÷ 800 = 3.5 hours.",
+       "career": "pilot",
+       "topic": "Speed"
+      },
+      {
+       "question": "A storm is sitting over the airport where you planned to land. What does the captain do?",
+       "options": [
+        "Divert to another airport",
+        "Land in the storm anyway",
+        "Turn off the radio",
+        "Circle until the fuel runs out"
+       ],
+       "answer": 0,
+       "explain": "Captains plan an alternate airport before every flight for exactly this.",
+       "career": "pilot",
+       "topic": "Safety"
+      },
+      {
+       "question": "150 bags are checked in and each weighs about 20 kg. About how much do the bags weigh?",
+       "options": [
+        "3,000 kg",
+        "1,500 kg",
+        "170 kg",
+        "30,000 kg"
+       ],
+       "answer": 0,
+       "explain": "150 × 20 = 3,000 kg. Weight changes how much fuel the plane needs.",
+       "career": "pilot",
+       "topic": "Multiplication"
+      },
+      {
+       "question": "Why do airlines have strict rest rules for pilots?",
+       "options": [
+        "Tired pilots make more mistakes",
+        "To save money",
+        "Passengers like it",
+        "Planes need rest too"
+       ],
+       "answer": 0,
+       "explain": "Rest keeps pilots alert, and alert pilots keep everyone safe.",
+       "career": "pilot",
+       "topic": "Safety"
+      },
+      {
+       "question": "The flight leaves at 22:40 and takes 3 hours 30 minutes, with no time change. When does it land?",
+       "options": [
+        "02:10",
+        "01:10",
+        "02:40",
+        "25:10"
+       ],
+       "answer": 0,
+       "explain": "22:40 plus 3 hours is 01:40, plus 30 minutes is 02:10.",
+       "career": "pilot",
+       "topic": "Time"
+      },
+      {
+       "question": "On board, who makes the final decision about the safety of the flight?",
+       "options": [
+        "The captain",
+        "The newest passenger",
+        "The airport shop",
+        "The baggage handler"
+       ],
+       "answer": 0,
+       "explain": "The captain commands the aircraft and is responsible for everyone on it.",
+       "career": "pilot",
+       "topic": "Safety"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer",
+   "name": "Farmer",
+   "colour": "#8fd16a",
+   "summary": "Grow food, care for the soil and sell your harvest.",
+   "mission_intro": "Harvest time in St. Elizabeth. Plan the rows, sell the crop and look after the land.",
+   "outfit_line": "Straw hat and overalls",
+   "level1_gear": {
+    "top": "overalls",
+    "head": "straw"
+   },
+   "guide": {
+    "day": "Farmers plan what to plant, look after the soil and animals, deal with the weather and sell their harvest. Modern farmers also use science and business skills.",
+    "fit": [
+     "Do you like being outdoors?",
+     "Do you like watching things grow?",
+     "Would you like to run your own business?"
+    ],
+    "subj": [
+     "English A",
+     "Mathematics",
+     "Agricultural Science",
+     "Biology",
+     "Principles of Business"
+    ],
+    "after": "Study agriculture at a college such as CASE, or learn on a family or community farm while you take business courses.",
+    "job": "Farm worker or manager, then your own farm selling to markets, hotels and supermarkets.",
+    "skills": [
+     "Plants",
+     "Measurement",
+     "Rounding",
+     "Money"
+    ],
+    "cape": [
+     "Agricultural Science",
+     "Biology",
+     "Environmental Science",
+     "Management of Business"
+    ],
+    "uni": "Agriculture programmes usually look for CSEC English A, Mathematics and a science, most often Agricultural Science or Biology."
+   },
+   "ladder": [
+    {
+     "level": 1,
+     "title": "Farm hand",
+     "intro": "Harvest time in St. Elizabeth. Learn how plants grow and how a crop becomes money.",
+     "gear": {
+      "head": "straw"
+     },
+     "pass_mark": 4,
+     "skill_gate": null,
+     "questions": [
+      {
+       "question": "What do plants need to make their own food?",
+       "options": [
+        "sunlight, water and air",
+        "only soil",
+        "darkness",
+        "sugar"
+       ],
+       "answer": 0,
+       "explain": "Leaves use sunlight, water and air to make food.",
+       "career": "farmer",
+       "topic": "Plants"
+      },
+      {
+       "question": "A farmer plants 6 rows with 8 yam hills in each row. How many hills?",
+       "options": [
+        "48",
+        "14",
+        "42",
+        "56"
+       ],
+       "answer": 0,
+       "explain": "6 × 8 = 48 hills.",
+       "career": "farmer",
+       "topic": "Measurement"
+      },
+      {
+       "question": "A farmer sells 20 kg of tomatoes at J$300 per kg. How much money is that?",
+       "options": [
+        "J$6,000",
+        "J$320",
+        "J$600",
+        "J$3,000"
+       ],
+       "answer": 0,
+       "explain": "20 × 300 = 6,000.",
+       "career": "farmer",
+       "topic": "Money"
+      },
+      {
+       "question": "How do bees help crops?",
+       "options": [
+        "they carry pollen between flowers",
+        "they eat the soil",
+        "they scare birds",
+        "they make rain"
+       ],
+       "answer": 0,
+       "explain": "Moving pollen helps flowers turn into fruit.",
+       "career": "farmer",
+       "topic": "Plants"
+      },
+      {
+       "question": "What is compost made from?",
+       "options": [
+        "food and plant scraps",
+        "plastic bags",
+        "stones",
+        "metal cans"
+       ],
+       "answer": 0,
+       "explain": "Old food and leaves rot into rich soil food.",
+       "career": "farmer",
+       "topic": "Plants"
+      },
+      {
+       "question": "The rain gauge showed 12 mm on Monday and 18 mm on Tuesday. What is the total?",
+       "options": [
+        "30 mm",
+        "6 mm",
+        "28 mm",
+        "216 mm"
+       ],
+       "answer": 0,
+       "explain": "12 + 18 = 30 mm of rain.",
+       "career": "farmer",
+       "topic": "Rounding"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "title": "Grower",
+     "intro": "You run your own rows now. Space the plants, feed the soil and save water in the dry season.",
+     "gear": {
+      "top": "overalls",
+      "shoe": "boots"
+     },
+     "pass_mark": 5,
+     "skill_gate": null,
+     "questions": [
+      {
+       "question": "Plants go 50 cm apart along a 10 m row. About how many plants fit?",
+       "options": [
+        "20",
+        "10",
+        "50",
+        "200"
+       ],
+       "answer": 0,
+       "explain": "10 m is 1,000 cm, and 1,000 ÷ 50 = 20.",
+       "career": "farmer",
+       "topic": "Measurement"
+      },
+      {
+       "question": "Which keeps water in the soil during a drought?",
+       "options": [
+        "Covering the soil with dry grass (mulch)",
+        "Leaving the soil bare",
+        "Burning the field",
+        "Ploughing at midday"
+       ],
+       "answer": 0,
+       "explain": "Mulch shades the soil so water dries out slower. Many St. Elizabeth farmers use dry guinea grass this way.",
+       "career": "farmer",
+       "topic": "Plants"
+      },
+      {
+       "question": "What does a soil pH test tell a farmer?",
+       "options": [
+        "How acidic or alkaline the soil is",
+        "How deep the soil is",
+        "What colour the soil is",
+        "How heavy the soil is"
+       ],
+       "answer": 0,
+       "explain": "Most crops grow best in soil that is only a little acidic, so pH guides what to add.",
+       "career": "farmer",
+       "topic": "Science"
+      },
+      {
+       "question": "One bag of fertiliser covers 400 square metres. How many bags does a 40 m by 20 m plot need?",
+       "options": [
+        "2",
+        "4",
+        "8",
+        "1"
+       ],
+       "answer": 0,
+       "explain": "40 × 20 = 800 square metres, and 800 ÷ 400 = 2 bags.",
+       "career": "farmer",
+       "topic": "Measurement"
+      },
+      {
+       "question": "Why does drip irrigation save water?",
+       "options": [
+        "It gives water straight to the roots",
+        "It sprays the road",
+        "It needs more pipes",
+        "It only works at night"
+       ],
+       "answer": 0,
+       "explain": "Water drips at the roots, so little is lost to sun and wind.",
+       "career": "farmer",
+       "topic": "Plants"
+      },
+      {
+       "question": "Why do farmers rotate crops, growing something different in a field each season?",
+       "options": [
+        "To keep the soil healthy and cut pests",
+        "To confuse buyers",
+        "Because seeds run out",
+        "To use more fertiliser"
+       ],
+       "answer": 0,
+       "explain": "Different crops use different nutrients and break the life cycle of pests.",
+       "career": "farmer",
+       "topic": "Plants"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "title": "Crop specialist",
+     "intro": "Other farmers come to you for advice. Fight pests safely, keep records and grow bigger harvests.",
+     "gear": {
+      "extra": "crate"
+     },
+     "pass_mark": 5,
+     "skill_gate": {
+      "topics": [
+       "Measurement",
+       "Money"
+      ],
+      "acc": 70,
+      "min": 4
+     },
+     "questions": [
+      {
+       "question": "A plot gave 300 kg of sweet peppers last season and 360 kg this season. By what percent did the harvest go up?",
+       "options": [
+        "20%",
+        "60%",
+        "6%",
+        "36%"
+       ],
+       "answer": 0,
+       "explain": "It went up by 60 kg. 60 ÷ 300 = 0.2, which is 20%.",
+       "career": "farmer",
+       "topic": "Percent"
+      },
+      {
+       "question": "Ladybirds in a field are good news. What do they eat?",
+       "options": [
+        "Aphids and other tiny pests",
+        "The leaves",
+        "The fruit",
+        "The roots"
+       ],
+       "answer": 0,
+       "explain": "Ladybirds are natural pest control, so fewer sprays are needed.",
+       "career": "farmer",
+       "topic": "Plants"
+      },
+      {
+       "question": "After spraying a pesticide, why must a farmer wait before harvesting?",
+       "options": [
+        "So the food is safe to eat",
+        "So the crop grows taller",
+        "So prices go up",
+        "So it rains"
+       ],
+       "answer": 0,
+       "explain": "The label gives a waiting time so the chemical can break down first.",
+       "career": "farmer",
+       "topic": "Safety"
+      },
+      {
+       "question": "200 seeds were planted and 170 sprouted. What percent sprouted?",
+       "options": [
+        "85%",
+        "70%",
+        "17%",
+        "30%"
+       ],
+       "answer": 0,
+       "explain": "170 ÷ 200 = 0.85, which is 85%.",
+       "career": "farmer",
+       "topic": "Percent"
+      },
+      {
+       "question": "Why do farmers keep records of what they plant, spray and sell?",
+       "options": [
+        "To learn what works and plan better",
+        "To decorate the shed",
+        "Because it is fun",
+        "To hide information"
+       ],
+       "answer": 0,
+       "explain": "Records show which crops and methods made money, and which did not.",
+       "career": "farmer",
+       "topic": "Data"
+      },
+      {
+       "question": "Where should harvested onions be stored so they keep well?",
+       "options": [
+        "Somewhere dry with air moving",
+        "In a wet sack",
+        "Under water",
+        "In a closed plastic bag"
+       ],
+       "answer": 0,
+       "explain": "Damp, airless storage makes onions rot. Dry, moving air keeps them longer.",
+       "career": "farmer",
+       "topic": "Plants"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "title": "Farm owner",
+     "intro": "Your farm is a business now. Cost the season, sign buyers and protect the farm from bad weather.",
+     "gear": {
+      "top": "agri",
+      "head": "agricap",
+      "extra": "clipboard"
+     },
+     "pass_mark": 5,
+     "skill_gate": {
+      "topics": [
+       "Money",
+       "Percent",
+       "Measurement"
+      ],
+      "acc": 70,
+      "min": 6
+     },
+     "questions": [
+      {
+       "question": "Seeds cost J$15,000, fertiliser J$25,000 and labour J$40,000. The crop sells for J$120,000. What is the profit?",
+       "options": [
+        "J$40,000",
+        "J$80,000",
+        "J$120,000",
+        "J$200,000"
+       ],
+       "answer": 0,
+       "explain": "Costs add to J$80,000. J$120,000 minus J$80,000 = J$40,000 profit.",
+       "career": "farmer",
+       "topic": "Money"
+      },
+      {
+       "question": "A supermarket wants 50 kg of tomatoes every week for 12 weeks. How much is that in total?",
+       "options": [
+        "600 kg",
+        "62 kg",
+        "500 kg",
+        "120 kg"
+       ],
+       "answer": 0,
+       "explain": "50 × 12 = 600 kg.",
+       "career": "farmer",
+       "topic": "Multiplication"
+      },
+      {
+       "question": "Tomato prices drop when everyone harvests at the same time. What can a smart farmer do?",
+       "options": [
+        "Plan to harvest when fewer farmers do",
+        "Throw the crop away",
+        "Stop selling",
+        "Plant only weeds"
+       ],
+       "answer": 0,
+       "explain": "Timing a harvest for when supply is low can earn a better price.",
+       "career": "farmer",
+       "topic": "Money"
+      },
+      {
+       "question": "A water tank holds 5,000 litres and the farm uses 250 litres a day. How many days will it last without rain?",
+       "options": [
+        "20 days",
+        "25 days",
+        "2 days",
+        "50 days"
+       ],
+       "answer": 0,
+       "explain": "5,000 ÷ 250 = 20 days.",
+       "career": "farmer",
+       "topic": "Division"
+      },
+      {
+       "question": "Why might a farm owner sign a supply contract with a hotel?",
+       "options": [
+        "To have a steady buyer and price",
+        "To stop selling",
+        "To avoid paying workers",
+        "To grow less"
+       ],
+       "answer": 0,
+       "explain": "A contract means guaranteed sales, which makes planning easier.",
+       "career": "farmer",
+       "topic": "Money"
+      },
+      {
+       "question": "Crop insurance helps a farmer most when…",
+       "options": [
+        "a hurricane or drought destroys the crop",
+        "prices go up",
+        "the farmer goes on holiday",
+        "the crop grows well"
+       ],
+       "answer": 0,
+       "explain": "Insurance pays out after a loss, so one bad season does not end the farm.",
+       "career": "farmer",
+       "topic": "Money"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "athlete",
+   "name": "Athlete and coach",
+   "colour": "#5fd38a",
+   "summary": "Train smart, read your times and look after your body.",
+   "mission_intro": "Trials at the National Stadium. Train smart, read your times and take care of your body.",
+   "outfit_line": "Track kit and headband",
+   "level1_gear": {
+    "top": "track",
+    "head": "headband"
+   },
+   "guide": {
+    "day": "Athletes train almost every day, follow a plan from their coach, eat well and rest. Coaches plan the training, study race times and help athletes stay healthy.",
+    "fit": [
+     "Do you love sport and moving?",
+     "Can you keep training when it is hard?",
+     "Do you like helping a team get better?"
+    ],
+    "subj": [
+     "English A",
+     "Mathematics",
+     "Physical Education and Sport",
+     "Biology"
+    ],
+    "after": "Train with a school or club team, and study sport or coaching at a college such as G.C. Foster College.",
+    "job": "Athlete on a club or national team, or a coach, PE teacher or sports scientist.",
+    "skills": [
+     "Data",
+     "Decimals",
+     "Speed",
+     "Health"
+    ],
+    "cape": [
+     "Physical Education and Sport",
+     "Biology",
+     "Communication Studies"
+    ],
+    "uni": "Sport and coaching programmes usually look for CSEC English A, Mathematics and Biology or Physical Education and Sport, along with your record in sport."
+   },
+   "ladder": [
+    {
+     "level": 1,
+     "title": "Athlete and coach",
+     "intro": "Trials at the National Stadium. Train smart, read your times and take care of your body.",
+     "gear": {
+      "top": "track",
+      "head": "headband"
+     },
+     "pass_mark": 4,
+     "skill_gate": null,
+     "questions": [
+      {
+       "question": "A sprinter runs 100 m in 10 seconds. How far is that each second?",
+       "options": [
+        "10 m",
+        "100 m",
+        "1 m",
+        "20 m"
+       ],
+       "answer": 0,
+       "explain": "100 ÷ 10 = 10 m every second.",
+       "career": "athlete",
+       "topic": "Speed"
+      },
+      {
+       "question": "What helps muscles recover after training?",
+       "options": [
+        "sleep and water",
+        "soda",
+        "staying up late",
+        "skipping meals"
+       ],
+       "answer": 0,
+       "explain": "Rest and water help the body repair itself.",
+       "career": "athlete",
+       "topic": "Health"
+      },
+      {
+       "question": "In a 4 × 100 m relay, how far does the team run in total?",
+       "options": [
+        "400 m",
+        "100 m",
+        "104 m",
+        "4 m"
+       ],
+       "answer": 0,
+       "explain": "4 runners × 100 m = 400 m.",
+       "career": "athlete",
+       "topic": "Data"
+      },
+      {
+       "question": "Your heart beats 20 times in 15 seconds. How many beats in 1 minute?",
+       "options": [
+        "80",
+        "35",
+        "60",
+        "20"
+       ],
+       "answer": 0,
+       "explain": "A minute has four 15-second parts. 20 × 4 = 80.",
+       "career": "athlete",
+       "topic": "Data"
+      },
+      {
+       "question": "Three race times: 11.2 s, 10.9 s and 11.5 s. Which is fastest?",
+       "options": [
+        "10.9 s",
+        "11.2 s",
+        "11.5 s",
+        "They are equal"
+       ],
+       "answer": 0,
+       "explain": "The smallest time is the fastest run.",
+       "career": "athlete",
+       "topic": "Decimals"
+      },
+      {
+       "question": "Why should you warm up before running?",
+       "options": [
+        "to help stop injuries",
+        "to get tired",
+        "to look cool",
+        "to waste time"
+       ],
+       "answer": 0,
+       "explain": "Warm muscles stretch more and are less likely to get hurt.",
+       "career": "athlete",
+       "topic": "Health"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "producer",
+   "name": "Music producer",
+   "colour": "#e58cff",
+   "summary": "Count the beats, shape the sound and protect your music.",
+   "mission_intro": "Studio session tonight. Count the beats, time the track and protect the music you make.",
+   "outfit_line": "Studio headphones and bomber jacket",
+   "level1_gear": {
+    "top": "bomber",
+    "head": "studio"
+   },
+   "guide": {
+    "day": "Music producers make beats, record artists, mix the sound and help a song come together. They work in studios, often late, and need to protect the music they create.",
+    "fit": [
+     "Do you love music?",
+     "Do you like using computers and gadgets?",
+     "Do you like working with creative people?"
+    ],
+    "subj": [
+     "English A",
+     "Mathematics",
+     "Music",
+     "Information Technology"
+    ],
+    "after": "Study music or audio at a college such as the Edna Manley College, and practise making beats and recording as much as you can.",
+    "job": "Studio assistant or sound engineer, then a producer with your own studio and artists.",
+    "skills": [
+     "Rhythm",
+     "Phonics",
+     "Rhymes",
+     "Science"
+    ],
+    "cape": [
+     "Performing Arts",
+     "Digital Media",
+     "Communication Studies"
+    ],
+    "uni": "Music programmes usually look for CSEC English A and Music, plus an audition. CAPE Performing Arts or Digital Media builds your portfolio."
+   },
+   "ladder": [
+    {
+     "level": 1,
+     "title": "Music producer",
+     "intro": "Studio session tonight. Count the beats, time the track and protect the music you make.",
+     "gear": {
+      "top": "bomber",
+      "head": "studio"
+     },
+     "pass_mark": 4,
+     "skill_gate": null,
+     "questions": [
+      {
+       "question": "A song has 4 beats in every bar. How many beats are in 8 bars?",
+       "options": [
+        "32",
+        "12",
+        "24",
+        "48"
+       ],
+       "answer": 0,
+       "explain": "4 × 8 = 32 beats.",
+       "career": "producer",
+       "topic": "Rhythm"
+      },
+      {
+       "question": "A song is 3 minutes and 30 seconds long. How many seconds is that?",
+       "options": [
+        "210",
+        "330",
+        "180",
+        "300"
+       ],
+       "answer": 0,
+       "explain": "3 × 60 = 180, plus 30 = 210 seconds.",
+       "career": "producer",
+       "topic": "Rhythm"
+      },
+      {
+       "question": "How does sound travel?",
+       "options": [
+        "as vibrations",
+        "as light",
+        "as magnets",
+        "as smoke"
+       ],
+       "answer": 0,
+       "explain": "Sound is a vibration that moves through the air to your ears.",
+       "career": "producer",
+       "topic": "Science"
+      },
+      {
+       "question": "Who owns a new song first?",
+       "options": [
+        "the person who made it",
+        "anyone who hears it",
+        "the radio station",
+        "the speaker company"
+       ],
+       "answer": 0,
+       "explain": "The creator owns it. That is called copyright.",
+       "career": "producer",
+       "topic": "Science"
+      },
+      {
+       "question": "A beat plays at 120 beats per minute. How many beats in 30 seconds?",
+       "options": [
+        "60",
+        "120",
+        "30",
+        "90"
+       ],
+       "answer": 0,
+       "explain": "30 seconds is half a minute. Half of 120 is 60.",
+       "career": "producer",
+       "topic": "Rhythm"
+      },
+      {
+       "question": "Turning the volume knob up changes the sound's…",
+       "options": [
+        "loudness",
+        "speed",
+        "words",
+        "language"
+       ],
+       "answer": 0,
+       "explain": "Volume is how loud a sound is.",
+       "career": "producer",
+       "topic": "Science"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher",
+   "name": "Teacher",
+   "colour": "#ffd166",
+   "summary": "Help students learn, plan lessons and lead a class.",
+   "mission_intro": "Your first week at a high school in St. Elizabeth. Plan the lesson, mark the work and help every student keep up.",
+   "outfit_line": "Staff lanyard up to a principal's blazer",
+   "level1_gear": {
+    "extra": "lanyard"
+   },
+   "guide": {
+    "day": "Teachers plan lessons, explain ideas in different ways, mark work and help each student keep up. Good teachers also notice when a student is struggling, in school or at home.",
+    "fit": [
+     "Do you like explaining things to your friends?",
+     "Are you patient when someone does not get it the first time?",
+     "Would you enjoy standing in front of a class?"
+    ],
+    "subj": [
+     "English A",
+     "Mathematics",
+     "The subjects you want to teach",
+     "Social Studies"
+    ],
+    "after": "Earn a Bachelor of Education at a teachers' college such as Mico University College or Shortwood Teachers' College, or at a university, then register to teach.",
+    "job": "Class teacher at a primary or high school. Later you can lead a department, then become a vice principal or principal.",
+    "skills": [
+     "Fractions",
+     "Percent",
+     "Data",
+     "Time"
+    ],
+    "cape": [
+     "Communication Studies",
+     "Caribbean Studies",
+     "The subject you want to teach"
+    ],
+    "uni": "UWI's Bachelor of Education asks for at least 5 CSEC passes including English A. Teachers' colleges look for English A, Mathematics and good passes in the subject you want to teach."
+   },
+   "ladder": [
+    {
+     "level": 1,
+     "title": "Student teacher",
+     "intro": "Teaching practice at a high school. Help the class teacher, time the lesson and mark the quizzes.",
+     "gear": {
+      "extra": "lanyard"
+     },
+     "pass_mark": 4,
+     "skill_gate": null,
+     "questions": [
+      {
+       "question": "A class has 30 students and 24 handed in homework. What fraction handed it in?",
+       "options": [
+        "4/5",
+        "3/4",
+        "2/3",
+        "24/25"
+       ],
+       "answer": 0,
+       "explain": "24/30 simplifies to 4/5 by dividing both by 6.",
+       "career": "teacher",
+       "topic": "Fractions"
+      },
+      {
+       "question": "A lesson starts at 10:15 and lasts 40 minutes. When does it end?",
+       "options": [
+        "10:55",
+        "10:45",
+        "11:05",
+        "11:15"
+       ],
+       "answer": 0,
+       "explain": "10:15 plus 40 minutes is 10:55.",
+       "career": "teacher",
+       "topic": "Time"
+      },
+      {
+       "question": "A student scored 18 out of 20 on a quiz. What percent is that?",
+       "options": [
+        "90%",
+        "80%",
+        "18%",
+        "85%"
+       ],
+       "answer": 0,
+       "explain": "18 ÷ 20 = 0.9, which is 90%.",
+       "career": "teacher",
+       "topic": "Percent"
+      },
+      {
+       "question": "A good lesson plan starts with…",
+       "options": [
+        "what students should be able to do by the end",
+        "the homework",
+        "the bell",
+        "the lunch menu"
+       ],
+       "answer": 0,
+       "explain": "Teachers plan backwards from the goal, then choose activities that reach it.",
+       "career": "teacher",
+       "topic": "Planning"
+      },
+      {
+       "question": "A student gets an answer wrong. What does a good teacher do?",
+       "options": [
+        "Explain it another way and let them try again",
+        "Laugh",
+        "Move on and say nothing",
+        "Send them out"
+       ],
+       "answer": 0,
+       "explain": "Mistakes are part of learning. A new explanation often makes it click.",
+       "career": "teacher",
+       "topic": "Planning"
+      },
+      {
+       "question": "A teacher has 3 classes of 32 students. How many quizzes are there to mark?",
+       "options": [
+        "96",
+        "35",
+        "64",
+        "92"
+       ],
+       "answer": 0,
+       "explain": "3 × 32 = 96 quizzes.",
+       "career": "teacher",
+       "topic": "Multiplication"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "title": "Class teacher",
+     "intro": "You have your own form class. Plan lessons, work out grades and help students who are falling behind.",
+     "gear": {
+      "top": "teach",
+      "head": "specs",
+      "extra": "none"
+     },
+     "pass_mark": 5,
+     "skill_gate": null,
+     "questions": [
+      {
+       "question": "Five test scores are 60, 70, 75, 85 and 90. What is the average?",
+       "options": [
+        "76",
+        "75",
+        "80",
+        "70"
+       ],
+       "answer": 0,
+       "explain": "They add to 380, and 380 ÷ 5 = 76.",
+       "career": "teacher",
+       "topic": "Data"
+      },
+      {
+       "question": "A teacher wants groups of 4 in a class of 34. How many full groups are there, and how many students are left over?",
+       "options": [
+        "8 groups, 2 left",
+        "9 groups, 0 left",
+        "8 groups, 4 left",
+        "7 groups, 6 left"
+       ],
+       "answer": 0,
+       "explain": "4 × 8 = 32, so 8 full groups with 2 students to add to groups.",
+       "career": "teacher",
+       "topic": "Division"
+      },
+      {
+       "question": "Which question checks understanding best?",
+       "options": [
+        "Why do you think that happened?",
+        "Did you get it?",
+        "Yes or no?",
+        "Are you listening?"
+       ],
+       "answer": 0,
+       "explain": "An open question makes students explain their thinking, which shows what they really understand.",
+       "career": "teacher",
+       "topic": "Planning"
+      },
+      {
+       "question": "A student reads slowly and struggles with long words. What helps most?",
+       "options": [
+        "Reading together and breaking words into parts",
+        "Skipping reading",
+        "Reading faster",
+        "Only giving maths work"
+       ],
+       "answer": 0,
+       "explain": "Breaking words into sounds and parts builds reading step by step.",
+       "career": "teacher",
+       "topic": "Comprehension"
+      },
+      {
+       "question": "A test is out of 50 and the pass mark is 60%. What score passes?",
+       "options": [
+        "30",
+        "25",
+        "35",
+        "60"
+       ],
+       "answer": 0,
+       "explain": "60% of 50 = 0.6 × 50 = 30.",
+       "career": "teacher",
+       "topic": "Percent"
+      },
+      {
+       "question": "28 out of 35 students passed. What percent passed?",
+       "options": [
+        "80%",
+        "70%",
+        "75%",
+        "28%"
+       ],
+       "answer": 0,
+       "explain": "28 ÷ 35 = 0.8, which is 80%.",
+       "career": "teacher",
+       "topic": "Percent"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "title": "Head of department",
+     "intro": "You lead the maths department. Plan the exams, spend the budget well and support new teachers.",
+     "gear": {
+      "top": "cardigan",
+      "extra": "book"
+     },
+     "pass_mark": 5,
+     "skill_gate": {
+      "topics": [
+       "Percent",
+       "Data"
+      ],
+      "acc": 70,
+      "min": 4
+     },
+     "questions": [
+      {
+       "question": "The department has 12 exams to schedule, 3 a day. How many days are needed?",
+       "options": [
+        "4",
+        "3",
+        "9",
+        "36"
+       ],
+       "answer": 0,
+       "explain": "12 ÷ 3 = 4 days.",
+       "career": "teacher",
+       "topic": "Division"
+      },
+      {
+       "question": "The budget is J$90,000 and each textbook costs J$2,500. How many textbooks can be bought?",
+       "options": [
+        "36",
+        "30",
+        "40",
+        "25"
+       ],
+       "answer": 0,
+       "explain": "90,000 ÷ 2,500 = 36 books.",
+       "career": "teacher",
+       "topic": "Money"
+      },
+      {
+       "question": "Class A averaged 62% and Class B averaged 78% on the same test. What should the head of department do first?",
+       "options": [
+        "Find out what Class B did differently and share it",
+        "Punish Class A",
+        "Ignore it",
+        "Hide the results"
+       ],
+       "answer": 0,
+       "explain": "Good leaders use results to spread what works.",
+       "career": "teacher",
+       "topic": "Data"
+      },
+      {
+       "question": "Passes rose from 55% to 66% of students. By how many percentage points did they rise?",
+       "options": [
+        "11",
+        "21",
+        "66",
+        "5"
+       ],
+       "answer": 0,
+       "explain": "66 minus 55 = 11 percentage points.",
+       "career": "teacher",
+       "topic": "Percent"
+      },
+      {
+       "question": "A new teacher joins the department. What support helps most?",
+       "options": [
+        "Pairing them with an experienced mentor",
+        "Leaving them alone",
+        "Giving them the hardest class with no help",
+        "Skipping their training"
+       ],
+       "answer": 0,
+       "explain": "A mentor helps new teachers settle in and improve faster.",
+       "career": "teacher",
+       "topic": "Planning"
+      },
+      {
+       "question": "In a mock exam most students scored between 40 and 49, and the pass mark is 50. What does this tell you?",
+       "options": [
+        "Most are close to passing, so revise the key topics",
+        "The test was perfect",
+        "Nobody studied",
+        "Stop teaching the topic"
+       ],
+       "answer": 0,
+       "explain": "Students just below the line gain the most from focused revision.",
+       "career": "teacher",
+       "topic": "Data"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "title": "Principal",
+     "intro": "You run the whole school. Plan classes for every student, manage the money and keep everyone safe.",
+     "gear": {
+      "top": "blazer",
+      "extra": "folder"
+     },
+     "pass_mark": 5,
+     "skill_gate": {
+      "topics": [
+       "Percent",
+       "Data",
+       "Division"
+      ],
+      "acc": 70,
+      "min": 6
+     },
+     "questions": [
+      {
+       "question": "A school has 1,080 students and wants classes of 36. How many classes are needed?",
+       "options": [
+        "30",
+        "36",
+        "27",
+        "40"
+       ],
+       "answer": 0,
+       "explain": "1,080 ÷ 36 = 30 classes.",
+       "career": "teacher",
+       "topic": "Division"
+      },
+      {
+       "question": "The school receives J$1,200,000 and spends 25% on repairs. How much is that?",
+       "options": [
+        "J$300,000",
+        "J$250,000",
+        "J$120,000",
+        "J$900,000"
+       ],
+       "answer": 0,
+       "explain": "25% is one quarter. 1,200,000 ÷ 4 = 300,000.",
+       "career": "teacher",
+       "topic": "Percent"
+      },
+      {
+       "question": "Attendance drops every Friday. What should the principal do first?",
+       "options": [
+        "Find out why by asking students, parents and teachers",
+        "Cancel Fridays",
+        "Blame the students",
+        "Do nothing"
+       ],
+       "answer": 0,
+       "explain": "You cannot fix a problem until you know its cause.",
+       "career": "teacher",
+       "topic": "Planning"
+      },
+      {
+       "question": "Which Jamaican law protects the personal information in student records?",
+       "options": [
+        "The Data Protection Act",
+        "The Road Traffic Act",
+        "The Fisheries Act",
+        "The Copyright Act"
+       ],
+       "answer": 0,
+       "explain": "The Data Protection Act sets rules for how personal information is collected, kept and shared.",
+       "career": "teacher",
+       "topic": "Comprehension"
+      },
+      {
+       "question": "There are 1,080 students and 45 teachers. How many students is that per teacher?",
+       "options": [
+        "24",
+        "30",
+        "20",
+        "45"
+       ],
+       "answer": 0,
+       "explain": "1,080 ÷ 45 = 24 students per teacher.",
+       "career": "teacher",
+       "topic": "Division"
+      },
+      {
+       "question": "A good school improvement plan…",
+       "options": [
+        "sets clear goals and checks progress",
+        "changes every day",
+        "is kept secret",
+        "has no goals"
+       ],
+       "answer": 0,
+       "explain": "Clear goals and regular checks show whether the plan is working.",
+       "career": "teacher",
+       "topic": "Planning"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
