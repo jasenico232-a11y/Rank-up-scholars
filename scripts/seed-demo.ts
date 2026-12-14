@@ -1,102 +1,101 @@
 /**
- * Demo data: one demo school and class with filler students and numbers
- * from content/demo.json, so people can see RankUp working before real
- * classes exist. Everything hangs off a school with is_demo = true.
+ * Demo (filler) data, for showing RankUp before real classes exist.
  *
- *   DATABASE_URL=... pnpm seed:demo -- --teacher you@school.edu.jm
- *   DATABASE_URL=... pnpm demo:remove
+ *   pnpm seed:demo -- --teacher you@school.edu.jm   add the demo class
+ *   pnpm demo:remove                                 show what removal would delete
+ *   pnpm demo:remove -- --yes                        delete it all
  *
- * The teacher must have signed up on the site first; the demo class is
- * added to their classes. Add --print to output the SQL instead of running it.
+ * Needs DATABASE_URL. The teacher must have signed up on the site first;
+ * the demo class is added to their classes. Removal deletes the demo
+ * school, its classes, students, matches and the phones' anonymous
+ * sign-ins, checks nothing is left, and rolls back if anything is.
+ * Add --print to output SQL instead of running it.
  */
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { connect, stableId } from "./lib/db";
-import { jsonb, lit } from "./lib/sql";
+import type { Client } from "pg";
+import { connect } from "./lib/db";
+import { checkSql, removeSql, seedSql, type Demo } from "./lib/demo-sql";
 
-type DemoStudent = { nickname: string; pin: string; rp: number; week_rp: number; xp: number; coins: number; dream_job?: string; avatar: Record<string, string> };
-type Demo = { school: string; class: { name: string; grade: number; join_code: string }; students: DemoStudent[] };
+const demo = JSON.parse(readFileSync(resolve(process.cwd(), "content/demo.json"), "utf8")) as Demo;
+const fillerNames = demo.students.map((s) => s.nickname);
 
-const SCHOOL_ID = stableId("school:demo");
-const CLASS_ID = stableId("class:demo");
+async function inTransaction<T>(db: Client, work: () => Promise<T>): Promise<T> {
+  await db.query("begin");
+  try {
+    const out = await work();
+    await db.query("commit");
+    return out;
+  } catch (e) {
+    await db.query("rollback");
+    throw e;
+  }
+}
 
-export const removeSql = `
-delete from public.students where class_id in (select id from public.classes where school_id in (select id from public.schools where is_demo));
-delete from public.classes where school_id in (select id from public.schools where is_demo);
-update public.teachers set school_id = null where school_id in (select id from public.schools where is_demo);
-delete from public.schools where is_demo;`;
+type CheckRow = { what: string; n: number; detail: string | null };
 
-function seedSql(demo: Demo, teacherEmail: string): string {
-  const owned = (a: Record<string, string>) =>
-    ["top", "head", "extra", "shoe"].filter((k) => a[k] && a[k] !== "none").map((k) => `${k}:${a[k]}`);
-  const rows = demo.students.map((s) => {
-    const id = stableId(`student:demo:${s.nickname}`);
-    const items = ["top:coral", "top:teal", "head:none", "extra:none", "shoe:white", ...owned(s.avatar)];
-    return `
-insert into public.students (id, class_id, nickname, avatar, dream_job, consent_status, pin_hash)
-  values (${lit(id)}, ${lit(CLASS_ID)}, ${lit(s.nickname)}, ${jsonb(s.avatar)}, ${lit(s.dream_job ?? null)}, 'given',
-    extensions.crypt(${lit(s.pin)}, extensions.gen_salt('bf', 8)))
-  on conflict (id) do update set nickname = excluded.nickname, avatar = excluded.avatar, dream_job = excluded.dream_job, pin_hash = excluded.pin_hash, pin_failed = 0, locked_until = null;
-insert into public.student_stats (student_id, rp, week_rp, xp, coins) values (${lit(id)}, ${s.rp}, ${s.week_rp}, ${s.xp}, ${s.coins})
-  on conflict (student_id) do update set rp = excluded.rp, week_rp = excluded.week_rp, xp = excluded.xp, coins = excluded.coins;
-insert into public.inventory (student_id, item_id, source) select ${lit(id)}, x, 'starter' from unnest(array[${items.map(lit).join(",")}]) x on conflict do nothing;`;
-  });
-  return `
-do $$ begin
-  if not exists (select 1 from public.teachers t join auth.users u on u.id = t.id where lower(u.email) = lower(${lit(teacherEmail)})) then
-    raise exception 'No teacher with that email. Sign up on the site first, then run this again.';
-  end if;
-end $$;
-insert into public.schools (id, name, parish, is_demo) values (${lit(SCHOOL_ID)}, ${lit(demo.school)}, 'Demo', true)
-  on conflict (id) do update set name = excluded.name, is_demo = true;
-update public.teachers set school_id = ${lit(SCHOOL_ID)}
-  where school_id is null and id = (select id from auth.users where lower(email) = lower(${lit(teacherEmail)}));
-insert into public.classes (id, school_id, name, grade, join_code, created_by)
-  select ${lit(CLASS_ID)}, ${lit(SCHOOL_ID)}, ${lit(demo.class.name)}, ${demo.class.grade}, ${lit(demo.class.join_code)}, u.id
-  from auth.users u where lower(u.email) = lower(${lit(teacherEmail)})
-  on conflict (id) do update set name = excluded.name, grade = excluded.grade, join_code = excluded.join_code;
-insert into public.class_teachers (class_id, teacher_id)
-  select ${lit(CLASS_ID)}, u.id from auth.users u where lower(u.email) = lower(${lit(teacherEmail)}) on conflict do nothing;
-${rows.join("\n")}`;
+async function check(db: Client): Promise<CheckRow[]> {
+  // pg returns one result per statement; the summary is the last one.
+  const results = (await db.query(checkSql(fillerNames))) as unknown as { rows: CheckRow[] }[];
+  return results[results.length - 1].rows;
 }
 
 async function main() {
   const args = process.argv.slice(2);
   const remove = args.includes("--remove");
-  const print = args.includes("--print");
-  let sql: string;
-  if (remove) {
-    sql = removeSql;
-  } else {
-    const at = args.indexOf("--teacher");
-    const email = at >= 0 ? args[at + 1] : process.env.DEMO_TEACHER_EMAIL;
-    if (!email) {
-      console.error("Pass --teacher <email of a teacher who signed up on the site>.");
-      process.exit(1);
+  const yes = args.includes("--yes");
+  const includeAdded = args.includes("--include-added-students");
+
+  if (args.includes("--print")) {
+    // The check and the delete each gather the demo rows, so each gets its own transaction.
+    if (remove) console.log(`begin;\n${checkSql(fillerNames)}\nrollback;${yes ? `\nbegin;\n${removeSql}\ncommit;` : "\n-- add --yes to print the delete"}`);
+    else {
+      const email = args[args.indexOf("--teacher") + 1];
+      if (!email || email.startsWith("--")) throw new Error("Pass --teacher <email>.");
+      console.log(`begin;\n${seedSql(demo, email)}\ncommit;`);
     }
-    const demo = JSON.parse(readFileSync(resolve(process.cwd(), "content/demo.json"), "utf8")) as Demo;
-    sql = seedSql(demo, email);
-  }
-  if (print) {
-    console.log(`begin;\n${sql}\ncommit;`);
     return;
   }
+
   const db = connect();
   await db.connect();
   try {
-    await db.query("begin");
-    await db.query(sql);
-    await db.query("commit");
-    console.log(remove ? "Demo data removed." : "Demo class ready. Students join with code DEMO4C and the PINs in content/demo.json.");
-  } catch (e) {
-    await db.query("rollback");
-    throw e;
+    if (!remove) {
+      const at = args.indexOf("--teacher");
+      const email = at >= 0 ? args[at + 1] : process.env.DEMO_TEACHER_EMAIL;
+      if (!email) throw new Error("Pass --teacher <email of a teacher who signed up on the site>.");
+      await inTransaction(db, () => db.query(seedSql(demo, email)));
+      console.log(`Demo class ready. Students join with code ${demo.class.join_code} and the PINs in content/demo.json.`);
+      return;
+    }
+
+    const rows = await inTransaction(db, () => check(db));
+    console.log("Demo data found:");
+    for (const r of rows) console.log(`  ${r.what}: ${r.n}${r.detail ? ` (${r.detail})` : ""}`);
+    const added = rows.find((r) => r.what === "students added by hand");
+    if (added && added.n > 0 && !includeAdded) {
+      console.log(`\nSomeone added ${added.n} student(s) to a demo class by hand: ${added.detail}.`);
+      console.log("If any of them are real children, move them to a real class first.");
+      console.log("To delete them with the demo data, run again with --yes --include-added-students.");
+      process.exitCode = 1;
+      return;
+    }
+    if (!yes) {
+      console.log("\nNothing deleted. Run again with --yes to delete all of this.");
+      return;
+    }
+    await inTransaction(db, () => db.query(removeSql));
+    const after = await inTransaction(db, () => check(db));
+    if (after.some((r) => r.n > 0)) throw new Error("Demo data is still there after removal.");
+    console.log("\nDemo data removed and checked: none left. Real schools were not touched.");
+    const moved = rows.find((r) => r.what === "teachers whose school is the demo school")?.n ?? 0;
+    if (moved > 0) console.log(`${moved} teacher(s) will pick their real school the next time they sign in.`);
   } finally {
     await db.end();
   }
 }
 
-main().catch((e) => {
+main().catch((e: unknown) => {
   console.error(e instanceof Error ? e.message : e);
   process.exit(1);
 });

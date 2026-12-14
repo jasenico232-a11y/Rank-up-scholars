@@ -96,6 +96,7 @@ Build `hub/` from docs/05, including `app.score_match` and `submit_hub_results`.
 ## Before the first student plays
 
 - Run the smoke tests and the Playwright suite against the production project.
+- Remove the demo data: `pnpm demo:remove` shows what will go, then `pnpm demo:remove --yes` deletes it and checks nothing is left. Run it again and every count should be 0.
 - Check Supabase advisors (security and performance) and fix every warning.
 - Confirm anonymous sign-ins have Turnstile, email templates are branded, and the region is US East.
 - Print consent forms and login cards. Load the Newell question packs and check every question by hand.
